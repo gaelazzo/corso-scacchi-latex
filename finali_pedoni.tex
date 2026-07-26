@@ -1,0 +1,236 @@
+
+\ifdefined\mytemplateincluded\else
+\documentclass{mytemplate} % Se compilato autonomamente
+\fi
+
+\ifdefined\mainIncluded\else
+\begin{document} 
+
+\fi
+
+
+
+% Inizio del gruppo
+{
+\mychapter{Finali di pedoni}
+\begin{multicols}{3}
+
+
+\section{Re e pedone contro Re}
+
+\subsection{Pedone in  sesta}
+
+\newchessgame[setfen=4k3/8/3PK3/8/8/8/8/8 w - - 0 0]
+\chessboardTiny
+In questo caso chi vince dipende da chi ha il tratto. Infatti se la mossa è al nero il bianco non può vincere, poiché a 
+
+\mainline{1. d7}
+il nero risponde con 
+\mainline{1... Kd8}
+e il bianco non ha altra scelta che dare stallo o perdere il pedone
+
+\subsection{Opposizione}
+Quando i due re si trovano uno davanti all'altro separati da una casella diciamo che chi ha mosso per ultimo ha l'\textbf{opposizione}. In questo caso è l'opposizione vicina, infatti esiste anche l'opposizione lontana, che si può avere quando i due Re siano collocati in modo che chi deve muovere non può ottenere l'opposizione con nessuna mossa a sua disposizione a differenza dell'altro Re.
+
+
+\newchessgame[setfen=4k3/8/3PK3/8/8/8/8/8 w - - 0 0]
+mentre se il bianco gioca
+\mainline{1. Kd5}  il nero risponde con \mainline{1...Kd7 2.Ke5 Kd8!}
+\chessboardTiny
+e il bianco non può fare progressi. 
+La difesa del N è facile : \textbf{tiene il proprio Re in d7 o d8 fino a che il Re B non si trova sulla sesta traversa.} A quel punto lo piazza
+davanti al Re avversario.
+
+
+Viceversa se il tratto fosse al nero è il Bianco ad avere l'opposizione e il Nero perde. Infatti a 
+\newchessgame[setfen=4k3/8/3P4/3K4/8/8/8/8 b - - 0 1]
+\hidemoves{1.Ke6}
+\mainline {1... Kd8}
+\chessboardTiny 
+il bianco risponde spingendo il pedone e il Nero è costretto ad andare in c7 e permettere la promozione:
+\mainline{2. d7 Kc7 3. Ke7}
+\chessboardTiny
+
+Questa regola non vale se il pedone da promuovere è il pedone di torre. Infatti in questo caso viene a mancare la via di fuga per il Re Nero quando si spinge il pedone, e il finale è sempre patto a prescindere da chi abbia il tratto.
+Es.
+
+\newchessgame[setfen=6k1/8/5K1P/8/8/8/8/8 w - - 0 0]
+\hidemoves {1. Kg6}
+\chessboardTiny 
+\mainline{1...Kh8 2.h7}  stallo
+
+
+Se il Re B si trova davanti al proprio pedone, le possibilità di vincere
+sono molto maggiori, es. se
+
+\newchessgame[setfen=1k6/8/1K6/1P6/8/8/8/8 b - - 0 1]
+\chessboardTiny 
+
+
+ il B vince chiunque abbia il tratto.
+
+
+In generale, sempre per questo motivo, nei finali di Re e pedone contro Re, per ottenere la patta basta posizionare il proprio Re davanti al pedone avversario e continuare a tenercelo sin quando l'avversario non esaurisce le mosse.
+
+
+Quando il pedone è arretrato, la regola per il B è: avanzare il re il
+più possibile davanti al proprio pedone (badando a non perderlo) e solo
+allora avanzarlo.
+
+Es. :
+
+\newchessgame[setfen=8/8/8/6k1/8/8/5PK1/8 w - - 0 1]
+\chessboardTiny 
+
+
+
+Se muove il N allora 1)..Rg4 patta facilmente.
+
+Se muove il B allora il B vince :
+
+\mainline{1. Kg3!}  (non \variation{1. Kf3 Kf5! } e patta)
+
+\mainline{1..Kf5  2. Kf3!}
+
+se \variation{2. f4? Kf6} patta
+
+\mainline{2...Ke5 3. Kg4 Kf6, 4. Kf4! Ke6 5. Kg5! Kf7 6. Kf5 Ke7  7.Kg6 Ke8  8.f4!} solo ora, con il Re B sulla sesta traversa si avanza
+il pedone.
+\chessboardTiny 
+
+\mainline{8... Ke7 9.f5 Kf8 10.Kf6!} 
+\chessboardTiny 
+e vince.
+
+
+\subsection{Pedone in  quinta o meno}
+\newchessgame[setfen=8/8/3k4/8/2PK4/8/8/8 b - - 0 1]
+\chessboardTiny 
+Questa e simili posizioni sono tutte patte a prescindere da chi ha il tratto se il Nero si difende con il criterio che abbiamo esaminato. Ad esempio:
+\mainline{ 1. c5+ Kc6 2. Kc4 Kc7 3. Kd5 Kd7!}
+\chessboardTiny 
+e il bianco non può fare progressi, perché in pratica l'unico obiettivo che ha ottenuto è stato quello di scendere di una traversa, ma già sappiamo che ripetendo il procedimento, si troverà nel caso precedente, con posizione patta.
+
+Il Nero da parte sua però non deve cullarsi troppo,
+\newchessgame[setfen=8/8/3k4/8/2P5/2K5/8/8 w - - 0 1]
+\hidemoves{1.Kd4}
+\chessboardTiny 
+infatti ad esempio in questa posizione, col tratto al Nero, c'è un'unica mossa che patta mentre tutte le altre perdono, e la mossa corretta è
+\variation{1... Kc6} per impedire al Bianco di portarsi con il suo Re davanti al proprio pedone. In questo caso infatti, il bianco vince se ha l'opposizione vicina o lontana. Ad sempio  se il Nero risponde con \mainline{1...Kd7}
+\chessboardTiny 
+ la partita potrebbe continuare con \mainline{2. Kd5}, unica e che porta alla vittoria, poiché ora è il Bianco ad avere l'opposizione:
+ \mainline{2... Kc7 3.Kc5 Kd7 4. Kb6}
+\chessboardTiny 
+e ora se \mainline{4... Kd6 5. d5 Kd7 6. Kb7} e vince
+mentre se \variation{4...Kc8 5.Kc6 Kd8 6.Kb7 Kd7 7. c5} e vince 
+Quindi anche in posizioni dove il pedone non è ancora in sesta traversa, per vincere è necessario ottenere l'opposizione e collocare il proprio Re davanti al proprio pedone. Compito dell'avversario sarà proprio impedire questa manovra.
+La regola generale è avanzare il proprio Re davanti al proprio pedone il più possibile (senza però perderlo) e solo dopo avanzare il pedone.
+
+Esaminiamo un'altra posizione interessante:
+\newchessgame[setfen=8/8/5k2/8/8/8/5P2/5K2 w - - 0 0]
+\chessboardTiny 
+In questo caso, se toccasse al Nero, giocherebbbe Re in f5 e poi in f4 pattando, mentre col tratto al bianco, a \mainline{1. Ke2}
+il Nero ha un'unica mossa per pattare ed è \mainline{1... Ke6!} 
+\chessboardTiny 
+conquistando l'\textbf{opposizione lontana}.
+A questo punto a qualsiasi mossa del Re Bianco in avanti il Nero gli si parerà di fronte conquistando l'opposizione vicina, pattando.
+
+\section{Re e pedone contro Re e pedone}
+Non ci sono regole generali, ma distinguiamo due casi principali, ossia se i pedoni sono sulla stessa colonna o su colonne distinte.
+
+\subsection{Pedoni su stessa colonna}
+Di solito sono patti, ma se si riesce ad ottenere l'opposizione mentre si è sulla stessa traversa del proprio pedone, è possibile vincere. In genere bisogna cercare di infiltrarsi nell'area avversaria sfruttando l'opposizione. Vediamo un caso chiave.
+\newchessgame[setfen=3k4/8/3p4/3P4/8/2K5/8/8 w - - 0 0]
+\chessboardTiny 
+l'unica mossa che vince è 
+\mainline{1.Kb4!} 
+(se invece \variation{1.Kc4 Kc8!} e patta perché il N conquista l'opposizione lontana) \mainline{1... Kc7 2.Ka5 Kb7 3.Kb5}
+il Bianco ha conquistato l'opposizione portandosi sulla stessa traversa del proprio pedone, e vince:
+\mainline{3... Kc7 4.Ka6 Kc7 5. Kb6 Kd7 6. Kb7 Kd8 7.Kc6 Ke7 8. Kc7} e poi cattura il pedone.
+
+Se i pedoni sono su colonne diverse, di solito è patta a meno che non si riesca a catturare il pedone avversario in circostanze che poi consentano di rientrare nei casi vincenti visti prima.
+
+Vediamo un caso in cui il B riesce a pattare in modo rocambolesco.
+\newchessgame[setfen=8/5p2/8/8/8/1K1k4/1P6/8 w - - 0 0]
+\chessboardTiny 
+Sarebbe un errore \variation{1.Ka3} o \variation{1.Ka4} perché i due pedoni promuovono insieme  ma poi con Da1+ il N infila Re e Donna e vince
+quindi rimane \mainline{1.Ka2! f5 2.b4}
+\storegame{AA}
+e ora se il N cerca di catturare il pedone si ha \mainline{2... Kc4 3.b5 Kxb5 4. Kb3} 
+\chessboardTiny 
+e il re B è nel triangolo del pedone nero, che sarà catturato!
+
+\restoregame{AA}
+Se invece il N spinge il pedone anche il B lo continua a spingere e promuovono insieme ma non c'è più l'infilata quindi finisce patta.
+
+
+Vediamo un caso particolare
+\newchessgame[setfen=8/2k5/p1P5/P1K5/8/8/8/8 w - - 0 0]
+
+\chessboard[
+    tinyboard,
+    showmover=false,
+    pgfstyle=text,
+    padding=0.2ex,
+    % Definisci il contenuto e lo stile del testo
+    text=\tiny\bfseries 4,
+    markfield=b8,
+    text=\tiny\bfseries 3,
+    markfield=c8,
+    text=\tiny\bfseries 24,    
+    markfield=d8,
+    text=\tiny\bfseries 1,
+    markfield=c7,
+    text=\tiny\bfseries 2,
+    markfield=d6,
+    text=\tiny\bfseries 1,
+    markfield=c5,
+    text=\tiny\bfseries 3,
+    markfield=d5,    
+    text=\tiny\bfseries 4,
+    markfield=c4,    
+    text=\tiny\bfseries 4,
+    markfield=d4 
+]
+Il N dovrebbe rispondere a Rc5 con Rc7 (come nella posizione attuale), e a Rd6 con Rd8, per cui a Rd5 con Rc8 (da cui si può spostare nelle due caselle che abbiamo appena visto). Ma se il B gioca Rc4 (che controlla d5 e c5) il N deve andare in b8 o d8, che controllano c7 e c8. E stessa cosa vale per la casella d5 del bianco. Ossia alle caselle c4 e c5 del bianco corrispondono b8 e d8 del N. Questa è la chiave di volta per vincere.
+\mainline{1.Kd5 Kc8 2.Kc4 Kd8} non importa se giochiamo Rc4 o Rd4, il punto è che poi giocando Rd4 (o Rc4) il N non avrà modo di saltare in b8 (o d8 se era andato in b8)
+\chessboardTiny 
+\mainline{3. Kd4! Kc8 4.Kd5!}
+\chessboardTiny 
+\mainline{4... Kc7 5.Kc5} e il B è riuscito a tornare nella posizione iniziale, passando però la mossa al Nero!
+A questo punto il B vince, ad esempio con \mainline{5... Kd8 6.Kd6 Kc8 7.c7 Kb7 8. Kd7 Ka7 9.Kc6}
+\chessboardTiny 
+
+
+Vediamo un altro caso in cui il B riesce a pattare in modo rocambolesco.
+
+\newchessgame[setfen=8/5k2/7K/1p6/8/P7/8/8 w - - 0 0]
+\chessboardTiny 
+Il bianco patta con 
+\mainline{1. Kg5 Ke6 2. Kf4 Kd5 3. Ke3 Kc5 4. a4 bxa4 5. Kd3 Kb4 6. Kc2 Ka3 7. Kc3}
+\chessboardTiny 
+e il nero rimane ingabbiato con patta
+
+Altro esempio:
+\newchessgame[setfen=8/8/1p6/8/k1K5/8/6P1/8 w - - 0 1]
+\chessboardTiny 
+
+
+\mainline{ 1. g4 b5+ 2. Kd3}
+e non \variation{2. Kc3? b4+} e il N guadagna un tempo prezioso 
+\mainline{2... b4 3. g5 Ka3} il N è costretto a perdere un tempo con il Re ora o dopo altrimenti il Re bianco riesce ad arrivare in b1
+\chessboardTiny 
+
+\mainline{4. g6 b3 5. g7 b2 6. Kc2!} il Bianco costringe il Re nero a difendere il pedone da a2
+\mainline{6... Ka2 7. g8=Q+ }
+
+
+
+\end{multicols}
+
+} %fine del gruppo
+
+
+\ifdefined\mainIncluded\else
+\end{document} 
+\fi

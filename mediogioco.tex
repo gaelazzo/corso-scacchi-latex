@@ -1,0 +1,372 @@
+
+\ifdefined\mytemplateincluded\else
+\documentclass{mytemplate} % Se compilato autonomamente
+\fi
+
+
+
+\ifdefined\mainIncluded\else
+\begin{document} 
+
+
+
+\fi
+
+
+
+% Inizio del gruppo
+{
+\chapter{Mediogioco}
+
+\begin{multicols}{3}
+
+\section{Il mediogioco: tattica, strategia, valutazione della posizione}\label{il-mediogioco-tattica-strategia-valutazione-della-posizione}
+
+Il mediogioco è la fase centrale di una partita a scacchi, in cui ambo le parti cercano in vari modi di
+
+\begin{itemize}
+\item portarsi in un vantaggio materiale tale da vincere il finale agevolmente
+\item dare scacco matto!
+\end{itemize}
+
+Chiaramente, non sempre è possibile riuscire in questi intenti, ed a
+volte ci si "accontenta", una volta divenuti esperti (o quasi) nella
+tecnica del finale, di pervenirvi con un vantaggio appena sufficiente
+per essere sicuri di vincerlo.
+
+L' arma più importante nel mediogioco è senza dubbio la
+\textbf{tattica}. La tattica è la capacità di riuscire a prevedere una
+sequenza di mosse in cui l' avversario non ha (in genere)
+molte scelte a disposizione, e alla conclusione della quale chi ha
+iniziato la sequenza consegue un vantaggio (in genere materiale). La
+sequenza in questione è detta \textbf{combinazione}. Caratteristica di
+una combinazione è che le mosse sono state tutte previste da chi la
+mette in atto, almeno nei limiti imposti dal tempo e dalle capacità
+umane.
+
+La \textbf{strategia}, invece è la capacità di organizzare un piano a
+lungo termine, in cui non si prevedono con esattezza le mosse di ambo le
+parti, ma si ha un \textbf{piano generale} su ciò che si vuol fare,
+pronti in qualsiasi momento a sfruttare le risorse tattiche
+(combinazioni) delle posizioni che si verificheranno.
+
+Essenziale, sia per la tattica che per la strategia, è il saper dare una
+valutazione di una posizione raggiunta (o raggiungibile), ossia
+chiedersi, ad un certo momento delle proprie analisi: "\textbf{Chi sta
+meglio?}".
+
+Più precisamente e rapidamente si riesce a valutare una posizione, e
+meglio si gioca a scacchi. Sarebbe ingenuo sperare di giocare bene a
+scacchi senza aver sviluppato una buona capacità di analisi
+"\textbf{statica}" della posizione.
+
+I principali elementi su cui ci si basa per valutare una posizione sono:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi})}
+\item   vantaggio materiale
+\item  sicurezza della posizione del Re
+\item  controllo ed occupazione dello spazio
+\item  sviluppo ed organizzazione dei pezzi
+\item  situazione centrale
+\item  linee aperte
+\item  pedoni passati
+\item  pedoni deboli
+\item  case deboli
+\item  isole di pedoni
+\item  debolezza di case di un certo colore
+\end{enumerate}
+
+Sui punti 7-10 torneremo in seguito, inoltre esamineremo alcuni
+particolari motivi tattici nelle lezioni successive.
+
+Le linee aperte sono colonne o diagonali in cui un nostro pezzo ha
+libertà di muoversi. Si dice che tale pezzo \textbf{controlla} quella
+linea. Una linea aperta perde molta della sua importanza se non vi è un
+pezzo capace di sfruttarla (es. colonna aperta senza donne o torri in
+grado di installarvisi).
+
+Riguardo l' organizzazione dei pezzi, si preferiranno le
+posizioni in cui si collocano più pezzi possibile su linee aperte
+(adeguate alle loro capacità di movimento!) ed i cavalli in avamposti o
+in posizioni da cui non possono essere cacciati con spinte di pedone.
+
+Un \textbf{avamposto} è una posizione che si trova su una linea aperta
+controllata da un nostro pezzo (es. una colonna aperta controllata da
+una nostra torre), in cui andiamo a mettere un altro pezzo. Il pezzo che
+va ad occupare l' avamposto sarà normalmente un Cavallo
+se la posizione è centrale, o una torre se la posizione è laterale.
+
+L' installazione di un avamposto in genere costituisce la
+base per l' organizzazione di nuovi attacchi, e produce
+indebolimenti nella posizione avversaria. Di conseguenza può essere
+considerato un obbiettivo \textbf{strategico}.
+
+A proposito del vantaggio materiale, non è in genere consigliabile
+giocare per cambiare i pezzi a tutti i costi una volta acquisito un
+vantaggio materiale anche minimo. E'{} preferibile
+mantenere posizioni \textbf{attive} di gioco, e operare cambi solo per
+evitare complicazioni indesiderate, o al limite solo se è possibile
+farlo senza perdite di tempi preziosi.
+
+Generalmente bisogna convertire un tipo di vantaggio in un altro in
+maniera dinamica. Ad esempio una partita potrebbe avere questo
+svolgimento: il Bianco sacrifica un pedone per ottenere
+l' iniziativa ed una posizione più attiva, poi converte
+l' iniziativa in vantaggio di spazio. In seguito il Nero,
+per riguadagnare spazio provoca un indebolimento di alcune sue case, ed
+il Bianco le attacca costringendo il Nero ad una posizione passiva, e
+dopo una serie di cambi ottiene un finale favorevole.
+
+Quindi la parola d' ordine è
+\textbf{DINAMICITA'{}}, convertire un vantaggio in un
+altro senza dare un obbiettivo fisso all' avversario per
+pareggiare il gioco.
+
+Nello studio di un' apertura è bene non imparare
+semplicemente le sequenze sterili di mosse, ma avere chiari i motivi
+strategici tipici dell' apertura, e possibilmente quali
+sono i motivi tattici più ricorrenti.
+
+Ecco un'analisi di una partita con un occhio particolare ai piani
+strategici dei due colori.
+
+\subsection{Gligoric - Cvitan, Urba,
+1992}\label{gligoric---cvitan-urba-1992}
+
+\newgame
+
+\mainline{1. d4 Nf6 2. c4 c5 3. d5}
+
+\begin{center}
+\scalebox{0.75}{\showboard}
+\end{center}
+
+
+
+Il Nero è limitato, nello sviluppo, dall' incunearsi di
+questo pedone, e non può fare a meno di considerare delle contromisure.
+
+Le idee potrebbero essere: sviluppare l' Af8 in g7 ed
+impadronirsi della diagonale nera, indebolite dal Bianco con le due
+mosse di pedone, e contrattaccare con un' avanzata di
+pedoni sull' ala di donna.
+
+Come risolvere lo sviluppo dell' alfiere chiaro? La
+spinta d6 indebolirebbe la casa e6 e renderebbe più difficile
+un' eventuale spinta di liberazione e6.
+
+\mainline{3...e6}
+
+\begin{center}
+\scalebox{0.75}{\showboard}
+\end{center}
+
+
+Il Nero decide di giocare subito per una liberazione centrale; 4)dxe ..
+dxe non darebbe nulla al Bianco.
+
+\mainline{4. Nc3}
+
+\begin{center}
+\scalebox{0.75}{\showboard}
+\end{center}
+
+
+
+Per sostenere il pedone in d4 più agevolmente, e controllare il centro.
+
+\mainline{4...exd5 5. cxd5 d6}
+
+\begin{center}
+\scalebox{0.75}{\showboard}
+\end{center}
+
+
+
+Questa mossa ora è più giocabile, anche perchè il pedone d5 è più
+debole.
+
+\mainline{6.  e4}
+\begin{center}
+\scalebox{0.75}{\showboard}
+\end{center}
+
+
+
+
+Il Bianco rinforza subito il pedone d5, che limita lo sviluppo del Nero.
+
+\mainline{6...g6}
+
+
+\begin{center}
+\scalebox{0.75}{\showboard}
+\end{center}
+
+
+Per sviluppare l' alfiere in fianchetto.
+
+\mainline{7. Nf3}
+
+
+Sarebbe prematura 7)f4..Ag7, 8)e5..dxe, 9)fxe..Cfd7 (Cg4? 10)e6!),
+10)e6..fxe, 11)dxe..Axc3+!, 12)bxc..De7 con posiz. complicata.
+
+\mainline{7...Bg7 8. Be2 O-O 9. O-O a6}
+
+Prepara la spinta b5
+
+\begin{center}
+\scalebox{0.75}{\showboard}
+\end{center}
+
+\mainline{10.a4}
+
+guadagna spazio sull' ala di donna, e contrasta
+l' avanzata avversaria.
+
+\mainline{10...Bg4}
+
+Per cambiare l' alfiere chiaro con il Cf3, che sembra più
+attivo.
+
+
+\mainline{11. Bf4 Bxf3 12. Bxf3 Re8 13. Re1 Qc7}
+
+\begin{center}
+\scalebox{0.75}{\showboard}
+\end{center}
+
+Per Cbd7. Un' altra idea sarebbe stata b6 per Ta8-a7-e7
+
+\mainline{14. e5!}
+
+\begin{center}
+\scalebox{0.75}{\showboard}
+\end{center}
+
+\mainline{14...dxe5 15. d6 Qb6 16. a5!!}
+
+\begin{center}
+\scalebox{0.75}{\showboard}
+\end{center}
+
+
+Il Bianco ha sacrificato un pedone per distogliere la donna dai suoi
+compiti difensivi e trascinarla allo scoperto nel campo nemico.
+
+\mainline{16...Qb4!}
+\begin{center}
+\scalebox{0.75}{\showboard}
+\end{center}
+
+
+Non 16)..Dxb2??, 17)Ca4..Dd4, 18)Dxd4..cxd4, 19)Cb6!..Ta7,
+20)Txe5..Txe5, 21)Axe5 ed il N ha problemi a fronteggiare
+l' avanzata del pedone d6, ad es. : 21)..Cfd7,
+22)Axg7..Rxg7, 23)Cc8..Ta8, 24)Axb7 oppure : 21)..Cbd7, 22)Axf6..Cxf6,
+23)d7
+
+\mainline{17. Ra4 Qxb2 18. Bd2}
+
+
+\begin{center}
+\scalebox{0.75}{\showboard}
+\end{center}
+
+
+Cercando di intrappolare la donna con Tc2..Db4 e Cd5
+
+\mainline{18...c4 19. Rxc4 Nc6 20. Bxc6 bxc6 21. Rxc6 Qa3 22. Qa4! Qxa4 23. Nxa4}
+
+\begin{center}
+\scalebox{0.75}{\showboard}
+\end{center}
+
+Il nero ha restituito il pedone, è compresso e deve fronteggiare
+l' avanzata del pedone d6.
+
+\mainline{23...Bf8}
+
+Per iniziare un attacco concentrico contro il pedone d6
+
+\mainline{24. Nb6}
+
+Chiude la colonna ed installa un controllo su d7
+
+\mainline{24...Rad8}
+
+Raddoppia il controllo su d7 e d6
+
+\mainline{25. Bb4}
+
+Difende il pedone d6, ma al contempo lo inchioda. In realtà era migliore
+Ag5 (provare ad analizzare tale mossa).
+
+
+\begin{center}
+\scalebox{0.75}{\showboard}
+\end{center}
+
+\mainline{25..Re6}
+\mainline{26. Rd1 h5}
+
+\begin{center}
+\scalebox{0.75}{\showboard}
+\end{center}
+
+Si noti la posizione passiva del N, che non ha più mosse attive da fare.
+
+\mainline{27. Kf1 Kg7 28. Ke2 g5 29. Nc4 Ra8 30. Rc7}
+
+\begin{center}
+\scalebox{0.75}{\showboard}
+\end{center}
+
+
+Il B deve liberarsi delle inchiodature sulla sesta traversa e sulla
+diagonale a3-f8 per poter spingere il proprio pedone.
+
+\mainline{30... Kg6 31.Ba3 Ne4 32. Rd3 Rd8 33. d7}
+
+\begin{center}
+\scalebox{0.75}{\showboard}
+\end{center}
+
+Il pedone può finalmente marciare !
+
+\mainline{33...Bxa3 34. Rxa3 Nd6! 35. Nb6}
+
+
+\begin{center}
+\scalebox{0.75}{\showboard}
+\end{center}
+
+Mai effettuare cambi in posizioni in cui si ha l' iniziativa ed una posizione superiore !
+
+\mainline{35...Nb5 36.Rc8! }
+\begin{center}
+\scalebox{0.75}{\showboard}
+
+  \textbf{1--0}
+\end{center}
+
+
+
+
+Un possibile seguito sarebbe stato 37)..Txd7, 38)Cxd7..Cxa3,
+39)Cxe6..Rxe6, 40)Tc6+..Rd7, 41)Txa6..Cc4, 42)Th6..Cxa5, 43)Txh5
+
+con posizione assolutamente vinta per il Bianco.
+
+\end{multicols}
+
+
+
+} %fine del gruppo
+
+
+\ifdefined\mainIncluded\else
+\end{document} 
+\fi

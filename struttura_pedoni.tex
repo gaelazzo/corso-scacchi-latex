@@ -1,0 +1,243 @@
+
+\ifdefined\mytemplateincluded\else
+\documentclass{mytemplate} % Se compilato autonomamente
+\fi
+
+\ifdefined\mainIncluded\else
+\begin{document} 
+
+
+\fi
+
+
+
+% Inizio del gruppo
+{
+\mychapter{La struttura dei pedoni}
+\begin{multicols}{2}
+
+
+\mysection{La struttura dei pedoni}\label{la-struttura-dei-pedoni}
+
+La struttura dei pedoni determina, sin dalle mosse iniziali, l'indirizzo
+strategico della partita. Vediamo innanzitutto alcune definizioni :
+
+
+
+
+\begin{enumerate}
+\def\labelenumi{\alph{enumi})}
+\item
+  pedone passato\\
+  un pedone è passato se non ha pedoni avversari che lo intralcino lungo il suo cammino verso la promozione
+\item
+  pedone isolato\\
+  è un pedone che non può essere difeso da altri pedoni posti su colonne adiacenti
+\item
+  pedoni uniti\\
+  sono due o più pedoni posti su colonne adiacenti
+\item
+  pedoni doppiati\\
+  sono due o più pedoni sulla stessa colonna
+\item
+  gruppo o isola di pedoni\\
+  sono pedoni uniti, separati dagli altri gruppi di pedoni da una o più   colonne prive di pedoni
+\item
+  catena di pedoni\\
+  è un gruppo di pedoni, posti su colonne adiacenti, che si difendono reciprocamente, ed orientati nella stessa direzione
+\item
+  pedone arretrato\\
+  pedone che si trova virtualmente isolato dai compagni, poiché non gli è consentito avanzare per ricongiungersi ad essi
+\end{enumerate}
+
+Spesso la strategia di uno o entrambi i giocatori, nel finale, è di crearsi un pedone passato. Nel mediogioco, la forza di un pedone passato
+è generalmente minore, in quanto il difendente dispone di materiale sufficiente per bloccarne l'avanzata (es. ponendo un cavallo sul cammino
+verso la promozione del pedone). Nel finale, la riduzione del materiale presente sulla scacchiera rende più oneroso il compito dei pezzi
+necessari a frenare o bloccare i pedoni passati; quindi, se questi vengono sostenuti adeguatamente, determinano una posizione passiva di
+chi deve cercare di bloccarli o catturarli.
+
+L'obiettivo della creazione di un pedone passato si ottiene spesso operando una semplificazione di pedoni su un lato della scacchiera dove
+si ha una maggioranza di pedoni. 
+
+Quasi sempre l'obiettivo strategico di ciascun giocatore è di creare nello schieramento avversario una debolezza strutturale. Un pedone è
+debole se non è difendibile da altri pedoni; lo stesso vale per una casa. Lo sfruttamento di una debolezza può essere diretto o indiretto.
+
+Un esempio di sfruttamento diretto di una debolezza è l'attacco di un
+pedone con forze sufficienti a catturarlo (anche detto attacco
+\textbf{concentrico}). Lo sfruttamento indiretto invece consiste nel costringere l'avversario a difendere un punto debole, limitandone in tal
+modo la mobilità, ed eventualmente creando un'altra debolezza nello schieramento nemico (dovuta allo spostamento del pezzo che si è dovuto
+muovere per la difesa), su cui dirigere un altro attacco.
+
+E' da notare che un pedone passato isolato può essere una forza oppure una debolezza a seconda delle forze di cui si dispone per sostenerlo e/o
+avanzarlo ulteriormente.
+
+In genere il pedone di donna isolato sarà una forza nel mediogioco.
+Infatti controlla le case c5 ed e5. Si può dimostrare che la casa d'avamposto d5 non è sufficiente a pareggiare il gioco, per il nero,
+poiché un cavallo in e5 esercita un'azione più efficace di uno in d5; ad esempio lo si può immaginare sostenuto da due forti alfieri in d3 e g5
+per un forte attacco sull'ala di Re.
+
+Nel finale ciò cambia drasticamente a favore del nero, infatti i punti c5 ed e5 perdono paerte della loro importanza, venendo a mancare i
+presupposti per un attacco sul Re; viceversa il punto d5 acquista importanza. A questo punto le case d5, c4 ed e4 possono diventare
+deboli, ed il bianco deve inoltre difendere il pedone in d4. Ciò può essere attenuato se si riesce a piazzare un torre in c7.
+
+
+
+
+\mysection{L'impedonatura}\label{limpedonatura}
+
+Impedonare l'avversario può servire a limitarne la mobilità. Questo
+perché
+
+\begin{itemize}
+\item
+  due pedoni isolati possono facilmente essere catturati e quindi  l'avversario è costretto a difenderli
+\item
+  due pedoni doppiati aggregati ad una massa di pedoni ne rendono  difficile l'avanzamento al centro\\
+  es.\\
+
+\newchessgame[setfen=6k1/ppp5/3p4/4p3/4P3/2PP4/P1P5/6K1 w - - 0 0]
+\chessboardTiny 
+
+
+
+  Se il B avesse il pedone in b2 invece che in c2, potrebbe giocare d4,  d5, c4, b4, c5. Invece così stando le cose, a d4, d5, c4
+  seguirebbe, per il nero, la semplice b6, che avrebbe effetto  paralizzante
+  
+  Con il pedone in d4 lo svantaggio dell'impedonatura è minimo, ma questo viene messo in evidenza durante un'avanzata.  
+  Quando i pedoni sono compatti parliamo di debolezza attiva.
+  
+\item
+  se si avanzano dei pedoni contro un complesso di pedoni doppiati, in  genere se ne mettono in luce ulteriori debolezze (es. si creano pedoni
+  arretrati, o pedoni doppiati isolati). In questo caso si parlerà di debolezza passiva.\\
+  es.\\
+\newchessgame[setfen=2r3k1/ppp2ppp/3p4/3Pp3/4P3/2P5/P1P1RPPP/5K2 w - - 0 0]
+\hidemoves{1.Kg1}
+\chessboardTiny 
+\mainline{1... c6  }
+Ora, se \variation{2. dxc6 Rxc6} e il N vince. Incece, su 
+\mainline{2. c4 cxd5 3. cxd5 b5} per fissare la debolezza in c2 \mainline{4. Kf1 b4 5. Ke1 Rc3} e il N sta molto meglio.
+\chessboardTiny 
+
+ Questo esempio suggerisce di cercare di fare avanzare il più possibile  i complessi doppiati dell'avversario, per poi metterne in luce le
+  debolezze strutturali. 
+\end{itemize}
+
+L'unica forza reale dell'impedonatura consiste nel fatto che in genere è difficile costringere il possessore di un complesso doppiato ad avanzare
+i propri pedoni. Quindi un complesso doppiato può favorire lo stabilirsi di un equilibrio al centro. 
+Consideriamo la posizione
+
+\newchessgame[setfen=6k1/ppp5/3p4/4p3/3PP3/2P5/P1P5/6K1 w - - 0 1]
+\chessboardTiny 
+E' difficile costringere il bianco a giocare dxe5 oppure d5, perché dopo un eventuale cambio in d4 il  pedone bianco in d4 sarà ancora sostenibile con il pedone in c2.
+
+Torniamo a questa posizione:
+\newchessgame[setfen=6k1/ppp5/3p4/4p3/4P3/2PP4/P1P5/6K1 w - - 0 0]
+\chessboardTiny 
+
+L'obiettivo del Nero è costringere il Bianco a giocare d4-d5 ma senza giocare c5 altrimenti d5 non potrebbe poi essere attaccato con c6 e mancherebbe anche la possibilità di  installare un avamposto in c5. E tanto meno il N deve giocare d5. 
+
+
+\mysubsection{Haakanson-Nimzowitsch}
+
+\newchessgame[
+    white={Haakanson}, 
+    black={Nimzowitsch}
+]
+\mainline{1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. Bg5 h6 5. Bxf6 Qxf6 6. e4 Bb7 7. Nc3 Bb4 8. Qd3 Bxc3 9. bxc3}
+\chessboardTiny
+Arrivando al complesso doppiato che stiamo analizzando
+
+\mainline{ 9...d6 10. Qe3 Nd7 11. Bd3 e5 12. O-O O-O 13. a4 a5 14. Ne1 }
+Qui probabilmente era già tempo di giocare Cd2 e poi f3 e poi la donna in f2
+\chessboardTiny
+(\variation{ 14. \xskakcomment{$\betteris$} Nd2 }  \variation{ 15. \xskakcomment{$\withidea$} f3 })
+\mainline{14... Rae8 15. f3 Qe6 16. Nc2}
+\chessboardTiny
+(\variation{16. \xskakcomment{$\betteris$} d5})
+\mainline{16... exd4 17. cxd4 f5 18. d5 }
+\chessboardTiny
+(\variation{18. \xskakcomment{$\betteris$} Rae1})
+\mainline{18... Qe5 19. Qd4 Nc5}
+\chessboardTiny
+Nimzowitsch usa il Cavallo in c5 (un avamposto perfetto) per bloccare tutto il lato di donna bianco, rendendo i pedoni c3 e d5 del tutto inutili e facili bersagli nel finale.
+\mainline{20. Rfd1 fxe4 21. fxe4 Nxd3 22. Rxd3 Qxd4+ 23. Rxd4}
+\chessboardTiny
+e il bianco perse un pedone e la partita.
+
+Nimzowitsch ha trasformato la visione dei pedoni doppiati da "semplice debolezza" a "problema di mobilità". Le sue idee cardine ancora valide sono:
+
+\begin{itemize}
+  \item \textbf{Il Blocco:} Il modo migliore per combattere i pedoni doppiati è bloccarli. Un pezzo (spesso un Cavallo) piazzato davanti al pedone doppiato più avanzato paralizza l'intera struttura.
+  \item \textbf{La colonna aperta:} L'unico compenso dinamico dell'impedonatura è la creazione di una colonna aperta per le Torri. Se questo vantaggio non viene sfruttato rapidamente, resta solo la debolezza strutturale.
+  \item \textbf{L'attacco ai lati:} Un complesso doppiato è forte finché è compatto. Nimzowitsch suggerisce di colpirlo con spinte di pedone laterali per costringerlo a "sfaldarsi" e creare nuovi pedoni isolati.
+\end{itemize}
+
+Possiamo 
+
+
+\mysubsection{Nimzowitsch-Rosselli}
+\newchessgame
+\mainline{1. Nf3 d5 2. b3 c5 3. e3 Nc6 4. Bb2 Bg4 5. h3 Bxf3 6. Qxf3 d4 7. Bb5 Qd6 8. e4}
+\chessboardTiny
+Meglio sarebbe stato, in accordo con le analisi di Nimzowitsch:
+\variation{8. \xskakcomment{$\betteris$} Bxc6+ bxc6 9. exd4} 
+La mossa più forte era però \variation{8. Na3} con l'idea di occupare l'avamposto in c4
+
+
+
+\mysubsection{Spielmann-Rubinstein}
+\newchessgame
+\mainline{1. e4 e5 2. Nf3 Nc6 3. Nc3 Nf6 4. Bb5 Bb4 5. O-O O-O 6. d3 d6 7. Bg5 Bxc3 8. bxc3 Qe7 9.Re1 Nd8}
+\chessboardTiny
+Questa è una posizione di equilibrio in cui la posizione di attacco del bianco al centro serve a compensare le sue debolezze dinamiche che diverrebbero ancora più evidenti se operasse la spinta d5.
+
+Osservazioni:
+\begin{itemize}
+\item Nero accetta l'impedonatura del Bianco (...Bxc3) per poi iniziare una manovra di riposizionamento. Il passaggio del cavallo da c6 a d8 e poi a e6 è un classico esempio di come si combatte un complesso doppiato:
+\item Si tolgono i bersagli (il cavallo si sposta).
+\item Si prepara la sfida al centro (...d5 o ...c6).
+\end{itemize}
+
+\mainline{10.d4 Ne6 11.Bc1 c6} 
+(\variation{11... \xskakcomment{$\betteris$} c5! 12.dxe5 dxe5 13.Nxe5? Nc7} )
+\mainline{12.Bf1 Rd8 13.g3 Qc7 14. Nh4}
+\chessboardTiny
+Qui il bianco vuole spingere in f4, in realtà la posizione è ancora in parità ma il Bianco ha l'iniziativa. Il Nero ha mancato di contrastare efficacemente il Bianco al centro.
+\mainline{14...d5 15.f4 exf4 16.e5 Ne4 17.gxf4 f5 18.exf6 Nxf6}
+\chessboardTiny
+Qui era molto meglio \variation{18...Qf7 19.fxg7 Nxg7} e la posizione del Bianco collassa.
+\mainline{19.f5 Nf8 20.Qf3}
+\chessboardTiny
+e il Bianco vinse con:
+\mainline{20...Qf7 21. Bd3 Bd7 22. Bxf4 Re8 23. Be5 c5 24. Kh1}
+\chessboardTiny
+Qui, sorprendentemente, analizzando con il computer la posizione diventa da estremamente in vantaggio del Bianco a pari, la continuazione corretta sarebbe stata
+\variation{24.Bxf6 Rxe1 25.Rxe1 gxf6 26.Kf2 Kh8 27.Rg1}
+In partita alla mossa del bianco invece seguì:
+\mainline {24...c4 25. Be2 Bc6 26. Qf4 N8d7 27. Bf3 Re7}
+\chessboardTiny
+(Qui sarebbe stato molto meglio il cambio \variation{27...Nxe5 28.dxe5 Qc7} e la posizione non è ancora completamente persa.)
+\mainline{ 28. Re2 Rf8 29. Rg1 Qe8 30. Reg2 Rff7 31. Qh6 Kf8}
+(maggiore resistenza avrebbe offerto \variation{31...Qf8})
+\mainline{32. Ng6+ hxg6 33. Qh8+ Ng8 34. Bd6 Qd8 35. Rxg6 Ndf6 36. Rxf6 Rxf6 37. Rxg7}
+e il Nero abbandona.
+
+L'analisi della partita Spielmann-Rubinstein è particolarmente preziosa perché mostra l'eccezione: il Bianco vince nonostante i pedoni doppiati grazie alla coppia degli alfieri e all'attacco diretto sul Re, ricordandoci che negli scacchi i vantaggi dinamici possono temporaneamente superare quelli strutturali.
+
+
+
+
+
+
+
+
+
+\end{multicols}
+
+} %fine del gruppo
+
+
+\ifdefined\mainIncluded\else
+\end{document} 
+\fi
+

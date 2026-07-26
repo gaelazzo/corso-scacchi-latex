@@ -1,0 +1,110 @@
+
+\ifdefined\mytemplateincluded\else
+\documentclass{mytemplate} % Se compilato autonomamente
+\fi
+
+\ifdefined\mainIncluded\else
+\begin{document} 
+
+
+\fi
+
+
+
+% Inizio del gruppo
+{
+\mychapter{Metodo di allenamento}
+\begin{multicols}{2}
+
+
+\mysection{Come allenarsi}
+
+Al fine di usare il tempo che si dedica agli scacchi nel modo più proficuo possibile, è bene adottare un metodo di allenamento adeguato alle proprie attitudini e capacità. Possiamo dare una prima classificazione dei fattori del gioco che meritano osservazione:
+
+\begin{itemize}
+\item
+  la tattica
+\item
+  la strategia
+\item
+  l'apertura
+\item
+  il finale
+\end{itemize}
+
+Prima di proseguire, devo premettere che la ``bravura'' (o meglio: le prestazioni) dei giocatori di scacchi si misura in punti ELO, che variano a seconda delle partite che si disputano nei tornei ufficiali.
+
+Senza dilungarci troppo, stabiliamo che un punteggio ELO ottimale sia di 3000. Considerando che assegnamo un punteggio di 1000 ad un principiante, vediamo come sono ripartiti i 2000 punti mancanti, secondo uno studio effettuato su un software scacchistico in commercio e sulle caratteristiche medie dei giocatori di circolo:
+
+\begin{itemize}
+\item
+  tattica: 900
+\item
+  strategia: 450
+\item
+  apertura: 400
+\item
+  finale: 250
+\end{itemize}
+
+Bisogna considerare che questi sono solo valori ideali, e, ad esempio, la forza tattica dei giocatori ``normali'' difficilmente supera i 200-300 punti, ragion per cui la tattica e la strategia hanno, ingenere, la stessa importanza.
+
+Sarebbe bene cercare onestamente di attribuirsi un punteggio nelle varie caratteristiche, e, anziché insistere nelle componenti dove si è già forti, impegnarsi nei propri punti deboli. E' necessario ricordare che:
+
+La strategia è impossibile senza la tattica; infatti la tattica serve a concretizzare le situazioni che si creano tramite la strategia.
+D'altronde è sbagliato illudersi di poter fare a meno della strategia e riuscire a vincere tutte le partite inventandosi qualche ``trucchetto'' tattico.
+
+Su molti testi, si afferma che per imparare a giocare a scacchi è necessario iniziare dallo studio dei finali. Probabilmente, anche non avendo il finale un grande peso nel complesso della forza di un giocatore, è anche vero che studiando i finali si ottengono anche altri scopi, quali: migliorare la propria capacità di coordinare i pezzi, migliorare la propria strategia, migliorare la propria tattica. Ossia studiare i finali non deve essere vista come un'operazione fine a se stessa.
+
+E' bene notare che anche uno studio ben fatto su un'apertura può servire a migliorare la propria strategia e tattica, sempre che non si imparino semplicemente le mosse ``a memoria''.
+
+Per migliorare la tattica esistono libri di esercizi; esistono anche libri sulla strategia e numerosissimi libri sulle aperture.
+
+Canal disse che ``La tattica precede nel tempo la strategia, così come la poesia la scienza; poi è la strategia che precede la tecnica, così come la scienza l'esperienza; infine la tecnica precede la psicologia, così come l'esperienza la saggezza.''
+
+A tal proposito, è bene ricordare che, essendo il nostro avversario un essere umano, che ha dei punti deboli, la nostra migliore mossa è quella che gli pone più problemi da risolvere contemporaneamente, in base alla sua preparazione, alle sue attitudini, e alla sua situazione psicologica. Immaginate che esiste un intero libro di nome ``Come vincere a scacchi con la psicologia''.
+
+\mysubsection{La tattica}
+
+La capacità tattica la possiamo a sua volta caratterizzare secondo alcuni parametri:
+
+\begin{itemize}
+\item
+  la velocità:\\
+  è inutile perdere un'ora o due per risolvere un esercizio, poiché in   partita non avremo mai tanto tempo per farlo; quindi nella risoluzione  di esercizi è bene fissarci un tempo massimo di risoluzione. E'  inoltre consigliabile risolvere esercizi raggruppati per tema e/o per  difficoltà.
+\item
+  la precisione:\\
+  è importante, per evitare di vedere combinazioni dove non ce ne sono,  di non considerare una o più difese, o di invertire le prime due mosse  di una combinazione. Ci possono essere giocatori molto forti  nonostante non siano molto precisi: ad esempio un giocatore può  \emph{intuire} che una certa mossa è buona anche senza averne  calcolato tutte le conseguenze. Analogamente un principiante può essere molto preciso, perché gioca solo le combinazioni (magari di una  sola mossa) di cui riesce a calcolarne la portata.
+\item
+  la profondità:\\
+  Bisogna imparare a:
+\end{itemize}
+
+\begin{enumerate}
+\def\labelenumi{\alph{enumi})}
+\item
+  selezionare correttamente le mosse da analizzare
+\item
+  esaminare una ed una sola volta ogni variante
+
+  Non è necessario che la profondità sia molto grande perché un   giocatore abbia una buona tattica. Anche 5 o 6 mosse vanno molto bene.
+\end{enumerate}
+
+\begin{itemize}
+\item
+  la diramabilità:\\
+  E' la capacità di analizzare un elevato numero di sotto-varianti;   probabilmente è questa la componente principale della tattica. Inoltre   la diramabilità è anche utile per analizzare partite posizionali
+\item
+  il colpo d'occhio\\
+  E' la capacità di trovare subito il punto critico della posizione, in   modo che utilizzando le proprie risorse combinative si possa fare  saltare la difesa avversaria. E' molto importante, in una partita  reale, avere colpo d'occhio, per non lasciarsi sfuggire le   combinazioni vincenti.
+\end{itemize}
+
+
+\end{multicols}
+
+} %fine del gruppo
+
+
+\ifdefined\mainIncluded\else
+\end{document} 
+\fi

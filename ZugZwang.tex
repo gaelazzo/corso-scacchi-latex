@@ -1,0 +1,150 @@
+
+\ifdefined\mytemplateincluded\else
+\documentclass{mytemplate} % Se compilato autonomamente
+\fi
+
+\ifdefined\mainIncluded\else
+\begin{document} 
+
+
+\fi
+
+
+
+% Inizio del gruppo
+{
+\mychapter{ZugZwang}
+\begin{multicols}{3}
+
+
+\mysection{Zug-Zwang}\label{zug-zwang}
+
+Nel finale, un'importante arma che si può utilizzare è quella dello
+zug-zwang. Un giocatore è in zug-zwang se, qualsiasi mossa egli faccia
+causa concessioni rilevanti (materiali o posizionali). A volte lo
+zug-zwang è reciproco in una certa posizione; in questi casi vince chi
+riesce a far si da raggiungere la posizione di zug-zwang reciproco con
+il tratto all'avversario. In tali posizioni le case dove si trovano i
+due Re sono dette ``case coniugate'' o ``minate''. Non si deve occupare
+per primi una casa, quando l'avversario ha la possibilità di occupare la
+casa coniugata ad essa, altrimenti ci si troverà in zug-zwang.
+
+Ecco un esempio di finale in cui si fa uso di queste case:
+
+\mysubsection{Esempio 1}
+
+\newchessgame[setfen=8/1b4k1/7p/8/5PPK/8/8/8 b - - 0 1]
+
+\chessboard[
+    boardfontsize=10pt,
+    inverse,
+    tinyboard
+]
+
+
+
+Il nero muove.
+
+Il B patta se riesce a cambiare uno dei propri pedoni per quello del
+nero, o anche se riesce, in un modo qualsiasi, a catturare il pedone
+nero. A tal fine, se toccasse al B egli giocherebbe g5, e quindi, se
+..hxg allora fxg patta. Altrimenti, se ..h5 allora Rxh5 patta.
+
+Ma il tratto è al N, che quindi previeme tale manovra con
+\textbf{1)..Af3}.Il B risponde con \textbf{2)Rg3}.
+
+Il piano del N è : portare l'alfiere in e8, e poi il Re in e4. Questo
+per impedire al Re bianco di portarsi in h5.
+
+\textbf{2)..Ac6!, 3)Rh4..Ae8, 4)Rg3}
+
+\newchessgame[setfen=4b3/6k1/7p/8/5PP1/6K1/8/8 b - - 0 4]
+\chessboardTiny
+
+Infatti, se 4)g5..h5, 5)f5 il N trasferisce l'alfiere in g4 e vince :
+5)..Rh7 (il B è in zug-zwang), 6)Rg3..Aa4,
+
+7)Rh4..Ad1, 8)Rg3..Ag4, 9)Rh4..Rg7! ed il N deve muovere uno dei due
+pedoni, permettendo al Re Ndi infilarsi tra essi e vincere.
+
+\textbf{4)..Rf7, 5)Rh3!}
+
+Infatti, se 5)Rh4?..Re6 il N vince rapidamente : 6)Rg3..Rd5, 7)Rh4..Rg4
+e così via.
+
+Se adesso 5)..Re6? allora 6)Rh4! patta :
+
+\begin{itemize}
+\item
+  6)..Ag6, 7)f5+ e patta
+\item
+  6)..Rd5(e7), 7)g5..h5, 8)f5..Re5, 9)g6 e patta
+\item
+  6)..Af7, 7)Rg3..Re7, 8)Rh4!..Rf8, 9)g5..h5, 10)f5..Rg7, 11)g6 e patta
+\item
+  6)..Af7,7)Rg3..Rd5, 8)g5..h5, 9)f5..Re5, 10)g6..Ae8, 11)Rh4 e patta
+\end{itemize}
+
+\textbf{5)..Re7!, 6)Rg3..Rd6!, 7)Rh4}
+
+se 7)Rh3 allora 7..Rd5
+
+\textbf{7)..Re6!, 8)Rg3..Rd5} e vince.
+
+
+Altro caso spettacolare:
+\mysubsection{Esempio 2}
+
+\newchessgame[setfen=5k2/4p2p/6P1/3K4/8/4B3/8/8 w - - 0 0]
+\chessboardTiny
+Il bianco vorrebbe promuovere il pedone ma apparentemente sembra impossibile. Eppure inizia con 
+\mainline{1. Bh6+! Kg8 } (se \variation{1... Ke8 2.gxh7} vince subito)
+\mainline{2. g7}
+\chessboardTiny
+e ora se \variation{2... e6+ 3.Kd6 Kf7 4.Ke5 Kg8 5.Kf6 e5 6. Ke7 e4 7.Kf6 e3 8.Bxe3 h6 9.Bxh6 Kh7 10.Kf7 } e vince
+Il punto di questa variazione è che il N è costretto a spingere i propri pedoni e a spostare il proprio Re in h7 perché non ha altre mosse disponibili.
+
+Se invece \mainline {2...Kf7 3. g8Q+!}
+\chessboardTiny
+\mainline {3... Kg8} unica mossa
+\mainline {4. Kf7 e6 5. Bh7#} matto affogato di alfiere.
+
+
+\mysubsection{Esempio 3}
+\newchessgame[setfen=k7/b7/K1P5/2N5/8/8/8/8 w - - 0 0]
+\chessboardTiny
+Il B vorrebbe promuovere ma il N dispone di una risorsa inaspettata:
+\mainline{1. c7 Bg8!} e il B non può promuovere a donna o a torre perché il N sarebbe in stallo.
+Promuovere a cavallo non porterebbe a nulla, ma sorprendentemente il B può promuovere ad Alfiere
+\mainline{2. c8B Bc7} il N può muovere l'alfiere in altre caselle, non cambierebbe nulla
+\mainline{3. Ne7 Bb6 4. Bb7#} 
+
+Esaminiamo un'altra posizione in cui il N vorrebbe rimanere fermo ma è costretto a muovere
+\newchessgame[setfen=8/q1pB4/pk3K2/8/PN1P4/8/8/8 w - - 0 1]
+\chessboardTiny
+Il bianco gioca
+\mainline{1. a5+ Kb7} perché su \variation{1... Kxa5 2. Nc6} guadagna la donna
+\mainline{2.Nc6 Qa8} la donna nera non ha altre case per sfuggire alla presa
+
+Ed è qui che subentra la mossa magistrale
+\mainline{3.Kg7}
+\chessboardTiny
+e il Nero non ha di meglio che perdere la donna e poi la partita.
+
+
+\mysubsection{Esempio 4}
+\newchessgame[setfen=8/8/8/1p4k1/1P3p2/5K2/6P1/8 w - - 0 1]
+\chessboardTiny
+Apparentemente la partita è patta, ad esempio su \variation{1.g3 fxg3 2.Kxg3 Kf5 3.Kf3} ma c'è un'idea che può portare il bianco a vincere: \mainline{1.Ke4 Kg4 2.Kd5 Kg3 3.Ke5}
+non porterebbe a nulla cercare di catturare il pedone in b5 perché il N promuoverebbe prima. L'obiettivo è catturare il pedone nero ``da sopra''.  \chessboardTiny
+\mainline{3... Kg4 4.Kf6 Kh4 5.Kf5 Kg3 6.Kg5} e il N deve perdere il pedone e poi la partita.
+
+
+\end{multicols}
+
+} %fine del gruppo
+
+
+\ifdefined\mainIncluded\else
+\end{document} 
+\fi

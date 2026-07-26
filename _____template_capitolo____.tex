@@ -1,0 +1,36 @@
+
+\ifdefined\mytemplateincluded\else
+\documentclass{mytemplate} % Se compilato autonomamente
+\fi
+
+\ifdefined\mainIncluded\else
+\begin{document} 
+
+
+\fi
+
+
+
+% Inizio del gruppo
+{
+\chapter{Progetto}
+\begin{multicols}{2}
+
+
+\section{Obiettivo}
+
+\subsection{Sotto sezione}
+
+\subsubsection{Sotto sotto sezione}
+
+\paragraph{Paragrafo}
+
+
+\end{multicols}
+
+} %fine del gruppo
+
+
+\ifdefined\mainIncluded\else
+\end{document} 
+\fi

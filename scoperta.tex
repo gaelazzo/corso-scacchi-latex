@@ -1,0 +1,201 @@
+
+\ifdefined\mytemplateincluded\else
+\documentclass{mytemplate} % Se compilato autonomamente
+\fi
+
+\ifdefined\mainIncluded\else
+\begin{document} 
+
+
+\fi
+
+
+
+% Inizio del gruppo
+{
+
+\mysection{L'attacco di scoperta}
+
+L'\textbf{attacco di scoperta} è una delle tattiche più potenti del gioco. 
+Si verifica quando un pezzo si sposta, \emph{liberando} la linea d'azione di un 
+secondo pezzo che fino a quel momento era nascosto dietro di lui. 
+Il pezzo che si muove funge da \emph{schermo}; spostandosi, rivela l'attacco del pezzo retrostante.
+
+In altre parole:
+\begin{quote}
+\textbf{Un attacco di scoperta è un attacco generato dal movimento di un pezzo che libera la linea d’attacco di un altro.}
+\end{quote}
+
+L'efficacia deriva dal fatto che l'avversario deve difendersi \textbf{non da una sola, ma da due minacce}:
+
+\begin{enumerate}
+    \item la minaccia del pezzo che si sposta, spesso un attacco, uno scacco o una minaccia di cattura;
+    \item la minaccia del pezzo ``scoperto'', spesso molto più forte.
+\end{enumerate}
+
+Distinguiamo tre modalità di attacco di scoperta:
+\begin{itemize}
+\item Scacco doppio, in cui il pezzo che si muove da scacco e scopre un ulteriore scacco da un altro pezzo. In questo caso il Re è costretto a muoversi, ossia non è possibile parare lo scacco 
+ o effettuare catture con altri pezzi.
+ \item Scacco di scoperta, in cui solo il pezzo retrostante da scacco, mentre il pezzo che si muove è libero di operare  altre minacce, ad esempio catture di pezzi di maggior valore
+ \item Attacco di scoperta, in cui il re nemico non è implicato
+\end{itemize}
+
+Gli attacchi di scoperta di ogni genere sono estremamente pericolosi e anche la minaccia stessa di un attacco di scoperta spesso porta il gioco ad una fine improvvisa.
+
+
+
+\mysubsection*{Esercizi}
+
+% Tre scacchiere affiancate
+\begin{center}
+\begin{tabular}{ccc}
+% 1
+\chessboard[
+    setfen=5r2/ppR2Nbk/1n3qp1/1b5p/8/1B6/P2Q1PPP/3R2K1 w - - 0 1,
+    boardfontsize=10pt,
+    smallboard
+]
+&
+% 2
+\chessboard[
+    setfen=r1q1r1k1/pb1nb1pp/1p1p1n2/2pP2N1/4p3/2N3PB/PP3P1P/R1BQ1RK1 w - - 0 0,
+    boardfontsize=10pt,
+    smallboard
+]
+&
+% 3
+\chessboard[
+    setfen=7k/1bpp2p1/3bp3/p4B2/2P5/P3BrPq/1PQ2P1P/4RRK1 b - - 0 0,
+    inverse,
+    boardfontsize=10pt,
+    smallboard
+]
+\\
+\textbf{Problema \#1} & \textbf{Problema \#2} & \textbf{Problema \#3} 
+\end{tabular}
+\end{center}
+
+
+\begin{center}
+\begin{tabular}{ccc}
+% 4
+\chessboard[
+    setfen=r5k1/pQp2qpp/8/4pbN1/3P4/6P1/PPr4P/1K1R3R b - - 0 0,
+    inverse,
+    boardfontsize=10pt,
+    smallboard
+]
+&
+% 5
+\chessboard[
+    setfen=r3r1k1/pp3pbp/3p2q1/3p4/2P1nP2/4PR1P/PPQ1B2K/R3B3 b - - 0 0,
+    inverse,
+    boardfontsize=10pt,
+    smallboard
+]
+&
+% 6
+\chessboard[
+    setfen=r1b1k2r/1pp2ppp/p1p5/8/3Qn1q1/8/PPPB2PP/2KR1B1R w kq - 0 0,
+    boardfontsize=10pt,
+    smallboard
+]
+\\
+\textbf{Problema \#4} & \textbf{Problema \#5} & \textbf{Problema \#6} 
+\end{tabular}
+\end{center}
+
+\begin{center}
+\begin{tabular}{ccc}
+% 7
+\chessboard[
+    setfen=r4rk1/1bp3pp/p3Pp2/1pb2P1Q/5B1N/1Pq1p1PK/P6P/R2R4 w - - 0 0,
+    boardfontsize=10pt,
+    smallboard
+]
+&
+% 8
+\chessboard[
+    setfen=r1b1knr1/pp2bp1p/1q2p3/5p2/3NN3/7P/PPPQBPP1/2KRR3 w q - 0 0,
+    boardfontsize=10pt,
+    smallboard
+]
+&
+% 9
+\chessboard[
+    setfen=3rr1k1/p4ppp/1p3q2/1P2n3/3Rn3/B3P3/B1Q2PPP/5RK1 b - - 0 0,
+    inverse,
+    boardfontsize=10pt,
+    smallboard
+]
+\\
+\textbf{Problema \#7} & \textbf{Problema \#8} & \textbf{Problema \#9} 
+\end{tabular}
+\end{center}
+
+\begin{center}
+\begin{tabular}{ccc}
+% 10
+\chessboard[
+    setfen=r1b1k2r/pp1nppbp/1qnp2p1/4P3/3N1P2/2N1B3/PPP1B1PP/R2QK2R w KQkq - 0 0,
+    boardfontsize=10pt,
+    smallboard
+]
+&
+% 11
+\chessboard[
+   setfen=6k1/pb2qpbp/3P2p1/Q7/N3r3/6B1/PP2r1PP/3RR2K b - - 0 0,
+    inverse,
+    boardfontsize=10pt,
+    smallboard
+]
+&
+% 12
+\chessboard[
+    setfen=3r3r/pk3ppp/1ppB1q2/4p3/2B1P1n1/Q2R4/1PP1NPPP/6K1 w - - 0 0,
+    boardfontsize=10pt,
+    smallboard
+]
+\\
+\textbf{Problema \#10} & \textbf{Problema \#11} & \textbf{Problema \#12} 
+
+\end{tabular}
+\end{center}
+
+
+\begin{center}
+\begin{tabular}{ccc}
+% 13
+\chessboard[
+    setfen=6k1/5R1p/pp5q/5Q2/2Pb4/8/P6P/7K w - - 0 1,
+    boardfontsize=10pt,
+    smallboard
+]
+&
+% 14
+\chessboard[
+    setfen=r1bq1rk1/pp1n1pp1/2p1p3/6b1/2PPBB2/4P3/PPQ2PP1/R3K2R w KQ - 0 0,
+    boardfontsize=10pt,
+    smallboard
+]
+&
+% 15
+\chessboard[
+    setfen=1r3rk1/5ppp/1q1p4/pnp5/4P3/1PP2P2/PB2QP1P/1K1R2R1 w - - 0 0,
+    boardfontsize=10pt,
+    smallboard
+]
+\\
+\textbf{Problema \#13} & \textbf{Problema \#14} & \textbf{Problema \#15} 
+
+\end{tabular}
+\end{center}
+
+
+} %fine del gruppo
+
+
+\ifdefined\mainIncluded\else
+\end{document} 
+\fi

@@ -1,0 +1,32 @@
+# File temporanei e output di LaTeX
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.synctex(busy)
+*.bbl
+*.blg
+*.bcf
+*.run.xml
+*.nav
+*.snm
+*.vrb
+*.idx
+*.ilg
+*.ind
+*.xdv
+*.dvi
+*.ps
+
+# PDF generati
+*.pdf
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store

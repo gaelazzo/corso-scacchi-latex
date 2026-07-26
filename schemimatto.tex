@@ -1,0 +1,1225 @@
+
+\ifdefined\mytemplateincluded\else
+\documentclass{mytemplate} % Se compilato autonomamente
+\fi
+
+\ifdefined\mainIncluded\else
+\begin{document} 
+
+
+\fi
+
+
+
+% Inizio del gruppo
+{
+\chapter{Schemi di matto}
+
+
+
+\section{Schemi di matto}
+
+ 
+\subsection{Arabian Mate}
+
+\begin{center}
+\begin{tabular}{ccc}
+
+\chessboard[
+    setfen=7k/R7/5N2/8/8/8/8/6K1 w - - 0 0,
+    boardfontsize=10pt,
+    smallboard
+]
+
+
+\chessboard[
+    setfen=7k/7R/5N2/8/8/8/8/6K1 b - - 0 0,
+    boardfontsize=10pt,
+    smallboard
+]
+
+\end{tabular}
+\end{center}
+
+\begin{center}
+\begin{tabular}{ccc}
+s
+\chessboard[
+    setfen=1q3bk1/3R3p/6np/8/4N1P1/5P1P/2r5/5R1K w - - 0 0,
+    boardfontsize=10pt,
+    smallboard
+]
+
+
+\chessboard[
+    setfen=1q3bk1/3R3p/5Nnp/8/6P1/5P1P/2r5/5R1K b - - 0 0,
+    boardfontsize=10pt,
+    addpgf={ \LastMove{e4}{f6}},
+    addpgf={\LastMove[red]{g8}{h8}},
+    smallboard
+]
+
+\chessboard[
+    setfen=1q3b1k/7R/5Nnp/8/6P1/5P1P/2r5/5R1K b - - 0 1,
+    boardfontsize=10pt,
+    addpgf={\LastMove{d7}{h7}},
+    smallboard
+]
+\end{tabular}
+\end{center}
+
+\subsection{Boden's Mate}
+
+\begin{center}
+\begin{tabular}{ccc}
+s
+\chessboard[
+    setfen=2kr4/pp1nqpp1/2p1pnp1/7r/1bBP1B2/2N2Q2/PPP2PPP/3RR1K1 w - - 0 0,
+    boardfontsize=10pt,
+    smallboard
+]
+
+\chessboard[
+    setfen=2kr4/pp1nqpp1/2Q1pnp1/7r/1bBP1B2/2N5/PPP2PPP/3RR1K1 b - - 0 0,
+    boardfontsize=10pt,
+    addpgf={\LastMove{f3}{c6}},
+    addpgf={\LastMove[red]{b7}{c6}},
+    smallboard
+]
+
+\chessboard[
+    setfen=2kr4/p2nqpp1/B1p1pnp1/7r/1b1P1B2/2N5/PPP2PPP/3RR1K1 b - - 0 1,
+    addpgf={\LastMove{c4}{a6}},
+    boardfontsize=10pt,
+    smallboard
+]
+
+\end{tabular}
+\end{center}
+
+
+\subsection{Epaulette Mate}
+
+\begin{center}
+\begin{tabular}{ccc}
+
+\chessboard[
+    setfen=3rkr2/8/8/8/8/8/Q7/6K1 w - - 0 0,
+    boardfontsize=10pt,
+    smallboard
+]
+
+
+\chessboard[
+    setfen=3rkr2/8/4Q3/8/8/8/8/6K1 b - - 0 0,
+    boardfontsize=10pt,
+    addpgf={\LastMove{a2}{e6}},
+    smallboard
+]
+
+\end{tabular}
+\end{center}
+
+\subsubsection{Esempio}
+
+\begin{center}
+\begin{tabular}{cccc}
+
+\chessboard[
+    setfen=r3q1kr/ppp5/3p2pQ/8/3PP1b1/5R2/PPP3P1/5RK1 w - - 0 2,
+    boardfontsize=8pt,
+    smallboard,
+    pgfstyle=myarrow, 
+]
+
+\chessboard[
+    setfen=r3qRkr/ppp5/3p2pQ/8/3PP1b1/8/PPP3P1/5RK1 b - - 0 2,
+    boardfontsize=8pt,
+    addpgf={\LastMove{f3}{f8}},
+    addpgf={\LastMove[red]{e8}{f8}},
+    tinyboard
+]
+
+\chessboard[
+    setfen=r4Rkr/ppp5/3p2pQ/8/3PP1b1/8/PPP3P1/6K1 b - - 0 3,
+    boardfontsize=10pt,
+    addpgf={\LastMove{f1}{f8}},
+    tinyboard
+]
+
+\chessboard[
+    setfen=5rkr/ppp5/3p2Q1/8/3PP1b1/8/PPP3P1/6K1 b - - 0 4,
+    boardfontsize=10pt,
+    addpgf={\LastMove[red]{a8}{f8}},
+    addpgf={\LastMove{h6}{g6}},
+    smallboard
+]
+\end{tabular}
+\end{center}
+
+
+\subsection{Swallow's Mate}
+
+
+\begin{center}
+\begin{tabular}{cccc}
+
+\chessboard[
+    setfen=3r1r2/4k3/7R/8/8/8/Q7/6K1 w - - 0 0,
+    boardfontsize=8pt,
+    tinyboard,
+    addpgf={\LastMove{a2}{e6}}
+]
+
+&
+\chessboard[
+    setfen=3r1r2/4k3/4Q2R/8/8/8/8/6K1 b - - 0 0,
+    boardfontsize=8pt,
+    tinyboard
+]
+&
+
+\chessboard[
+    setfen=5rkr/6p1/2R5/1q6/n7/8/PPQ5/1K4R1 w - - 0 0,
+    boardfontsize=8pt,
+    tinyboard
+]
+&
+\chessboard[
+    setfen=3Q1k2/1q3p2/8/1r3p2/3b4/8/1P6/1K5R b - - 0 1,
+    boardfontsize=8pt,
+    tinyboard
+]
+\\
+  \textbf{De6\#} & & \textbf{Esercizio} &   \textbf{Esercizio}
+\end{tabular}
+\end{center}
+
+
+\subsection{Morphy's Mate}
+
+
+\begin{center}
+\begin{tabular}{ccc}
+
+\chessboard[
+    setfen=5rk1/5ppp/8/8/6R1/2B5/8/6K1 w - - 0 0,
+    boardfontsize=10pt,
+    smallboard
+]
+
+\end{tabular}
+\end{center}
+
+
+
+\begin{center}
+\begin{tabular}{cccc}
+
+\chessboard[
+    setfen=5rk1/5pRp/8/8/8/2B5/8/6K1 b - - 0 0,
+    boardfontsize=10pt,
+    tinyboard,
+    addpgf={\LastMove{g4}{g7}}
+]
+&
+\chessboard[
+    setfen=5r1k/5R1p/8/8/8/2B5/8/6K1 b - - 0 1,
+    boardfontsize=8pt,
+    tinyboard,
+    addpgf={\LastMove{g7}{f7}}
+]
+&
+\chessboard[
+    setfen=5rk1/6Rp/8/8/8/2B5/8/6K1 b - - 0 2,
+    boardfontsize=10pt,
+    tinyboard,
+    addpgf={\LastMove{f7}{g7}}
+]
+&
+\chessboard[
+    setfen=5r1k/7p/8/8/8/2B3R1/8/6K1 b - - 0 3,
+    boardfontsize=10pt,
+    smallboard,
+    addpgf={\LastMove{g7}{g3}}
+]
+\\ {\footnotesize 1 \textbf{ Txg7+..Rg8}} &{\footnotesize 1 \textbf{2 Txf7+..Rg8}} & {\footnotesize 1\textbf{3 Tg7+..Rh8}} & {\footnotesize 1\textbf{4 Tg3+}  e matto a seguire}\\
+\end{tabular}
+\end{center}
+
+Bisogna eliminare il pedone in f7 per poter dare il matto finale con la torre, perché altrimenti il nero potrebbe parare lo scacco di scoperta spingendolo. 
+Un ruolo cruciale è svolto dal pedone nero in h7, che ne impedisce la fuga relegandolo nell'angolo.
+
+
+\subsection{Matto di Anastasia}
+
+
+\begin{center}
+\begin{tabular}{ccc}
+
+\chessboard[
+    setfen=8/kppN4/8/8/8/3R4/8/2K5 w - - 0 0,
+    boardfontsize=10pt,
+    smallboard,
+     addpgf={\LastMove{d3}{a3}}
+]
+
+&  
+
+\chessboard[
+    setfen=5rk1/5ppp/pqp5/1p1p1N2/1PnP4/P1R5/2Q2PPP/6K1 w - - 0 0,
+    boardfontsize=10pt,
+    smallboard
+]
+
+\\ & Esercizio
+
+
+\end{tabular}
+\end{center}
+
+
+
+\subsection{Matto di Blackburn}
+
+
+\begin{center}
+\begin{tabular}{ccc}
+
+\chessboard[
+    setfen=r4rk1/pbq1bp2/1pn3p1/2p3Np/2P4Q/1P1B4/PB3PPP/R4RK1 w - - 0 0,
+    boardfontsize=10pt,
+    smallboard,
+    addpgf={\LastMove{h4}{h5}},
+]
+
+&  
+
+\chessboard[
+    setfen=r4rk1/pbq1bp2/1pn5/2p3Np/2P5/1P1B4/PB3PPP/R4RK1 w - - 0 1,
+    boardfontsize=10pt,
+   addpgf={\LastMove[red]{g6}{h5}},
+   addpgf={\LastMove{d3}{h7}},
+    smallboard
+]
+
+\\ 1 Dxh5..gxh5 & 2 Ah7 matto
+
+
+
+\end{tabular}
+\end{center}
+
+
+
+
+\subsection{Matto di Damiano}
+
+
+\begin{center}
+\begin{tabular}{cccc}
+
+\chessboard[
+    setfen=1kr4r/1p6/1P5q/8/5p2/6p1/6P1/R3RQK1 w - - 0 0,
+    boardfontsize=10pt,
+    tinyboard,
+    addpgf={ \LastMove[red]{b8}{a8}},
+    addpgf={\LastMove{a1}{a8}},
+]
+
+&  
+
+\chessboard[
+    setfen=k1r4r/1p6/1P5q/8/5p2/6p1/6P1/R4QK1 b - - 0 1,
+    boardfontsize=10pt,
+    addpgf={ \LastMove[red]{a8}{b8}},
+    addpgf={\LastMove{e1}{a1}},
+    tinyboard
+]
+
+&
+\chessboard[
+    setfen=Rkr4r/1p6/1P5q/8/5p2/6p1/6P1/5QK1 b - - 0 2,
+    boardfontsize=10pt,
+    addpgf={ \LastMove[red]{b8}{a8}},
+    addpgf={\LastMove{a1}{a8}},
+    tinyboard
+]
+
+&
+\chessboard[
+    setfen=k1r4r/1p6/1P5q/8/5p2/6p1/6P1/Q5K1 b - - 0 3,
+    boardfontsize=10pt,
+    addpgf={ \LastMove[red]{a8}{b8}},
+    addpgf={ \LastMove{f1}{a1}},
+    addpgf={\LastMove[green]{a1}{a7}},
+    tinyboard
+]
+
+\\ 
+ \textbf{1 Txa8+..Rxa8} & \textbf{2 Ta1+..Rb7} & \textbf{3 Ta8+..Rxa8} & \textbf{4 Da1+ e matto a seguire}
+
+
+
+\end{tabular}
+\end{center}
+
+
+\subsection{Matto della scala mobile}
+
+
+
+
+\begin{center}
+\begin{tabular}{cccc}
+
+\chessboard[
+    setfen=8/8/8/8/1k6/pp4R1/q6Q/2K5 w - - 0 1,
+    boardfontsize=10pt,
+    tinyboard,
+    addpgf={ \LastMove[red]{b4}{c5}},
+    addpgf={\LastMove{h2}{h4}},
+]
+
+&  
+
+\chessboard[
+    setfen=8/8/8/2k5/7Q/pp4R1/q7/2K5 w - - 0 2,
+    boardfontsize=10pt,
+    addpgf={ \LastMove[red]{c5}{d6}},
+    addpgf={\LastMove{g3}{g5}},
+    tinyboard
+]
+
+&
+\chessboard[
+    setfen=8/8/3k4/6R1/7Q/pp6/q7/2K5 w - - 0 3,
+    boardfontsize=10pt,
+    addpgf={ \LastMove[red]{d6}{e7}},
+    addpgf={\LastMove{h4}{h6}},
+    tinyboard
+]
+
+&
+\chessboard[
+    setfen=8/4k3/7Q/6R1/8/pp6/q7/2K5 w - - 0 4,
+    boardfontsize=10pt,
+    addpgf={ \LastMove[red]{e7}{f8}},
+    addpgf={\LastMove{g5}{g7}},
+    addpgf={\LastMove[green]{h6}{h8}},
+    tinyboard
+]
+
+\\ 
+ \textbf{1 Dh4+..Rc5} & \textbf{2 Tg5+..Rd6} & \textbf{3 Dh6+..Re78} & \textbf{4 Tg7+ e matto a seguire}
+
+
+
+\end{tabular}
+\end{center}
+
+
+
+
+\subsection{Matto del triangolo}
+
+
+
+\begin{center}
+\begin{tabular}{ccc}
+
+\chessboard[
+    setfen=6k1/1q5p/8/6r1/8/1r6/1P3R2/1K3Q2 w - - 0 1,
+    boardfontsize=10pt,
+    smallboard,
+    addpgf={\LastMove{f2}{f8}},
+]
+
+&  
+
+\chessboard[
+    setfen=5R2/1q4kp/8/6r1/8/1r6/1P6/1K3Q2 w - - 0 2,
+    boardfontsize=10pt,
+    addpgf={\LastMove{g8}{g7}},
+    smallboard
+]
+
+&
+\chessboard[
+    setfen=5R2/1q4kp/5Q2/6r1/8/1r6/1P6/1K6 b - - 0 2,
+    boardfontsize=10pt,
+    addpgf={\LastMove{f1}{f6}},
+    smallboard
+]
+
+\\ 
+ \textbf{1 Tf2+ } & \textbf{1 ..Rg7} & \textbf{2 Df6\#} 
+
+
+
+\end{tabular}
+\end{center}
+
+
+
+
+\subsection{Kill box mate}
+
+
+
+\begin{center}
+\begin{tabular}{ccc}
+
+\chessboard[
+    setfen=6k1/1q6/5Q2/8/8/1r1R2r1/1P6/1K6 w - - 0 2,
+    boardfontsize=10pt,
+    smallboard,
+    addpgf={\LastMove{d3}{d8}},
+]
+
+&  
+
+\chessboard[
+    setfen=3R4/1q5k/5Q2/8/8/1r4r1/1P6/1K6 w - - 0 3,
+    boardfontsize=10pt,
+    addpgf={\LastMove{g8}{h7}},
+    smallboard
+]
+
+&
+\chessboard[
+    setfen=7R/1q5k/5Q2/8/8/1r4r1/1P6/1K6 b - - 0 3,
+    boardfontsize=10pt,
+    addpgf={\LastMove{d8}{h8}},
+    smallboard
+]
+
+\\ 
+ \textbf{1 Td8 } & \textbf{2 ..Rh7} & \textbf{2 Th8\#} 
+
+
+
+\end{tabular}
+\end{center}
+
+
+
+
+\subsection{Matto dell'imbecille}
+
+
+\begin{center}
+\begin{tabular}{c}
+
+\chessboard[
+    setfen=rnbqkbnr/pppp1ppp/4p3/8/6P1/5P2/PPPPP2P/RNBQKBNR b KQkq - 0 1,
+    boardfontsize=10pt,
+    smallboard,
+    addpgf={\LastMove{d8}{h4}}
+]
+
+
+\\ 
+ \textbf{1 Dh4\# } 
+
+
+
+\end{tabular}
+\end{center}
+
+
+
+
+\subsection{Matto soffocato}
+
+
+\begin{center}
+\begin{tabular}{cccc}
+
+\chessboard[
+    setfen=q1r4k/6p1/8/3Q2N1/8/8/2B5/1K6 w - - 0 0,
+    boardfontsize=10pt,
+    tinyboard,
+    addpgf={\LastMove{g5}{f7}},
+    addpgf={\LastMove[red]{h8}{g8}}
+]
+
+&
+\chessboard[
+    setfen=q1r3k1/5Np1/8/3Q4/8/8/2B5/1K6 w - - 0 1,
+    boardfontsize=10pt,
+    tinyboard,
+    addpgf={\LastMove{f7}{h6}},
+    addpgf={\LastMove[red]{g8}{h8}}
+]
+
+&
+
+\chessboard[
+    setfen=q1r4k/6p1/7N/3Q4/8/8/2B5/1K6 w - - 0 2,
+    boardfontsize=10pt,
+    tinyboard,
+    addpgf={\LastMove{d5}{g8}},
+    addpgf={\LastMove[red]{c8}{g8}}
+]
+
+& 
+
+\chessboard[
+    setfen=q5rk/6p1/7N/8/8/8/2B5/1K6 w - - 0 3,
+    boardfontsize=10pt,
+    tinyboard,
+    addpgf={\LastMove{h6}{f7}}
+]
+
+
+
+\\ 
+ \textbf{1 Cf7+..Rh8 }   & \textbf{ 2 Ch6+..Rg8 }& \textbf{ 3 Dg8+..Txg8} & \textbf{4 Cf7\#}
+
+
+
+\end{tabular}
+\end{center}
+
+
+
+
+\subsection{Matto di Max Lange}
+
+
+\begin{center}
+\begin{tabular}{cccc}
+
+\chessboard[
+    setfen=7k/6p1/7q/8/2B5/8/8/1K2Q3 w - - 0 0,
+    boardfontsize=10pt,
+    tinyboard,
+    addpgf={\LastMove{e1}{e8}},
+    addpgf={\LastMove[red]{h8}{h7}}
+]
+
+&
+\chessboard[
+    setfen=4Q3/6pk/7q/8/2B5/8/8/1K6 w - - 0 1,
+    boardfontsize=10pt,
+    tinyboard,
+    addpgf={\LastMove{c4}{g8}},
+    addpgf={\LastMove[red]{h7}{h8}}
+]
+
+&
+
+\chessboard[
+    setfen=4Q1Bk/6p1/7q/8/8/8/8/1K6 w - - 0 2,
+    boardfontsize=10pt,
+    tinyboard,
+    addpgf={\LastMove{g8}{f7}},
+    addpgf={\LastMove[red]{h8}{h7}}
+]
+
+& 
+
+\chessboard[
+    setfen=4Q3/5Bpk/7q/8/8/8/8/1K6 w - - 0 3,
+    boardfontsize=10pt,
+    tinyboard,
+    addpgf={\LastMove{e8}{g8}}
+]
+
+
+
+\\ 
+ \textbf{1 De8+..Rh7 }   & \textbf{ 2 Ag8+..Rh8 }& \textbf{ 3 Af7+..Rh7} & \textbf{4 Dg8\#}
+
+
+
+\end{tabular}
+\end{center}
+
+
+
+
+
+\subsection{Matto di Vukovic}
+
+
+\begin{center}
+\begin{tabular}{cccc}
+
+\chessboard[
+    setfen=4k3/2R5/5K2/1r1r1N2/8/8/8/8 w - - 0 0,
+    boardfontsize=10pt,
+    tinyboard,
+    addpgf={\LastMove{f5}{g7}},
+    addpgf={\LastMove[red]{e8}{d8}}
+]
+
+&
+\chessboard[
+    setfen=3k4/2R3N1/5K2/1r1r4/8/8/8/8 w - - 0 1,
+    boardfontsize=10pt,
+    tinyboard,
+    addpgf={\LastMove{g7}{e6}},
+    addpgf={\LastMove[red]{d8}{e8}}
+]
+
+&
+
+\chessboard[
+    setfen=4k3/2R5/4NK2/1r1r4/8/8/8/8 w - - 0 2,
+    boardfontsize=10pt,
+    tinyboard,
+    addpgf={\LastMove{c7}{e7}},
+]
+
+& 
+
+\chessboard[
+    setfen=4k3/4R3/4NK2/1r1r4/8/8/8/8 b - - 0 2,
+    boardfontsize=10pt,
+    tinyboard,
+    addpgf={\LastMove{c7}{e7}}
+]
+
+
+
+\\ 
+ \textbf{1 Cg7+..Rd8 }   & \textbf{ 2 Ce6+..Re8 }& \textbf{ 3 Te7\#} &
+
+
+
+\end{tabular}
+\end{center}
+
+
+
+\subsection{Alfiere di Damiano}
+
+
+
+\begin{center}
+\begin{tabular}{ccc}
+
+\chessboard[
+    setfen=1q3r1k/5pp1/7p/8/8/4Q3/1B6/1K6 w - - 0 0,
+    boardfontsize=10pt,
+    tinyboard,
+    addpgf={\LastMove{e3}{h6}},
+    addpgf={\LastMove[red]{h8}{g8}}
+]
+
+&
+\chessboard[
+    setfen=1q3rk1/5pp1/7Q/8/8/8/1B6/1K6 w - - 0 1,
+    boardfontsize=10pt,
+    tinyboard,
+    addpgf={\LastMove{h6}{g7}},
+]
+
+&
+
+\chessboard[
+    setfen=1q3rk1/5pQ1/8/8/8/8/1B6/1K6 b - - 0 1,
+    inverse,
+    boardfontsize=10pt,
+    tinyboard
+]
+
+
+
+
+
+\\ 
+ \textbf{1 Dh6..Rg8 }   & \textbf{ 2 Dg7\#}&
+
+
+
+\end{tabular}
+\end{center}
+
+
+
+
+
+\subsection{Matto di Cozio}
+
+
+
+\begin{center}
+\begin{tabular}{cccc}
+
+\chessboard[
+    setfen=5k2/1q3p2/6p1/1r4Q1/8/8/1P6/1K5R w - - 0 0,
+    boardfontsize=10pt,
+    tinyboard
+]
+
+&
+\chessboard[
+    setfen=3Q1k2/1q3p2/6p1/1r6/8/8/1P6/1K5R b - - 0 0,
+    inverse,
+    boardfontsize=10pt,
+    tinyboard,
+    addpgf={\LastMove{g5}{d8}},
+]
+
+&
+
+\chessboard[
+    setfen=3Q4/1q3pk1/6p1/1r6/8/8/1P6/1K5R w - - 0 1,
+    boardfontsize=10pt,
+    tinyboard,
+    addpgf={\LastMove{f8}{g7}},
+]
+
+
+&
+
+\chessboard[
+    setfen=7Q/1q3pk1/6p1/1r6/8/8/1P6/1K5R b - - 0 1,
+    boardfontsize=10pt,
+    tinyboard,
+    addpgf={\LastMove{d8}{h8}},
+]
+
+
+
+
+
+
+\\ 
+ & \textbf{1 Dd8 }   & \textbf{ 1 ..Rg7}& \textbf{2 Dh8\#}
+
+
+
+\end{tabular}
+\end{center}
+
+
+\subsection{Davide e Golia}
+Nel matto di Davide e Golia un pedone protetto dà scacco matto
+
+
+
+
+
+\begin{center}
+\begin{tabular}{cccc}
+
+
+\chessboard[
+    setfen=1q3rk1/1r3p1p/4nPpQ/8/6N1/8/1B6/1K6 w - - 0 1,
+    boardfontsize=10pt,
+    tinyboard,
+    addpgf={\LastMove{h6}{g7}},
+]
+
+&
+
+\chessboard[
+    setfen=1q3rk1/1r3pQp/4nPp1/8/6N1/8/1B6/1K6 b - - 0 1,
+    boardfontsize=10pt,
+    tinyboard,
+    addpgf={\LastMove{e6}{g7}},
+]
+
+&
+\chessboard[
+    setfen=1q3rk1/1r3pnp/5Pp1/8/6N1/8/1B6/1K6 w - - 0 2,
+    boardfontsize=10pt,
+    tinyboard,
+    addpgf={\LastMove{g5}{h6}},
+]
+
+&
+\chessboard[
+    setfen=1q3rk1/1r3pnp/5PpN/8/8/8/1B6/1K6 b - - 0 2,
+    boardfontsize=10pt,
+    tinyboard,
+    addpgf={\LastMove{g8}{h8}}
+]
+
+\\ 
+ \textbf{1 Dg7 }   & \textbf{ 1 ..Cxg7}& \textbf{2 Ch6+} & \textbf{2 ..Rh8 e matto a seguire}
+
+
+
+
+\end{tabular}
+\end{center}
+
+
+\newpage
+
+\subsection{Matto della balestra}
+Nel matto della balestra Donna e alfiere danno scacco matto sul re intrappolato a bordo scacchiera.
+
+
+
+
+
+\begin{center}
+\begin{tabular}{cccc}
+
+
+\chessboard[
+    setfen=5k2/3Q1pp1/1b6/5B2/8/8/1r3qPK/8 w - - 0 1,
+    boardfontsize=10pt,
+    tinyboard,
+    addpgf={\LastMove{d7}{d6}},
+]
+
+&
+
+\chessboard[
+    setfen=5k2/5pp1/1b1Q4/5B2/8/8/1r3qPK/8 b - - 0 1,
+    boardfontsize=10pt,
+    tinyboard,
+    addpgf={\LastMove{f8}{e8}},
+]
+
+&
+\chessboard[
+    setfen=4k3/3B1pp1/1b1Q4/8/8/8/1r3qPK/8 b - - 0 2,
+    boardfontsize=10pt,
+    tinyboard,
+    addpgf={\LastMove{f5}{d7}},
+]
+
+&
+\chessboard[
+    setfen=3k4/3B1pp1/1b1Q4/8/8/8/1r3qPK/8 w - - 0 3,
+    boardfontsize=10pt,
+    tinyboard,
+    addpgf={\LastMove{e8}{d8}}
+]
+\\ 
+
+ \textbf{1 Dd6+ }   & \textbf{ 1 ..Re8}& \textbf{2 Ad7+} & \textbf{2 ..Re8}
+
+\\ 
+\chessboard[
+    setfen=3k4/5pp1/1b1Q4/1B6/8/8/1r3qPK/8 b - - 0 3,
+    boardfontsize=10pt,
+    tinyboard,
+    addpgf={\LastMove{d7}{b5}},
+]
+
+&
+\chessboard[
+    setfen=2k5/5pp1/1b1Q4/1B6/8/8/1r3qPK/8 w - - 0 4,
+    boardfontsize=10pt,
+    tinyboard,
+    addpgf={\LastMove{d8}{c8}}
+]
+
+&
+\chessboard[
+    setfen=2k5/5pp1/Bb1Q4/8/8/8/1r3qPK/8 b - - 0 4,
+    boardfontsize=10pt,
+    tinyboard,
+    addpgf={\LastMove{b5}{a6}}
+]
+&
+
+\\ 
+
+ \textbf{3 Ab5+ }   & \textbf{ 3 ..Rc8}& \textbf{4 Aa6\#} &
+
+
+
+
+\end{tabular}
+\end{center}
+
+
+
+
+\subsection{Matto dei due cavalli}
+
+
+
+\begin{center}
+\begin{tabular}{ccc}
+
+
+\chessboard[
+    setfen=1q4k1/1r4nr/8/4N3/6N1/B7/1P6/1K6 w - - 0 0,
+    boardfontsize=10pt,
+    smallboard,
+    addpgf={\LastMove{g4}{f6}},
+]
+
+&
+
+\chessboard[
+    setfen=1q5k/1r4nr/5N2/4N3/8/B7/1P6/1K6 w - - 0 1,
+    boardfontsize=10pt,
+    smallboard,
+    addpgf={\LastMove{g8}{h8}},
+]
+
+&
+\chessboard[
+    setfen=1q5k/1r4nr/5NN1/8/8/B7/1P6/1K6 b - - 0 1,
+    boardfontsize=10pt,
+    smallboard,
+    addpgf={\LastMove{e5}{g6}},
+]
+
+\\ 
+
+ \textbf{1 Cf6+ }   & \textbf{ 1 ..Rh8}& \textbf{2 Cg6\#} 
+
+
+
+
+
+\end{tabular}
+\end{center}
+
+
+\subsection{Matto dei due alfieri}
+
+I due alfieri danno matto al Re bloccato nel suo angolo
+
+\begin{center}
+\begin{tabular}{cccc}
+
+
+\chessboard[
+    setfen=1r5k/7p/3q4/3B4/7Q/4b3/1P3B2/1K6 w - - 0 0,
+    boardfontsize=10pt,
+    tinyboard
+]
+
+&
+
+\chessboard[
+    setfen=1r5k/7p/3q4/3B4/3Q4/4b3/1P3B2/1K6 b - - 0 0,
+    boardfontsize=10pt,
+    tinyboard,
+    addpgf={\LastMove{h4}{d4}},
+]
+
+&
+\chessboard[
+    setfen=1r5k/7p/3q4/3B4/3b4/8/1P3B2/1K6 w - - 0 1,
+    boardfontsize=10pt,
+    tinyboard,
+    addpgf={\LastMove{e3}{d4}},
+]
+
+&
+\chessboard[
+    setfen=1r5k/7p/3q4/3B4/3B4/8/1P6/1K6 b - - 0 1,
+    boardfontsize=10pt,
+    tinyboard,
+    addpgf={\LastMove{f2}{d4}},
+]
+
+
+\\ 
+
+ \ & \textbf{1 Dd4+ }   & \textbf{ 1 ..Axd4}& \textbf{2 Axd4 } e poi matto
+
+
+
+
+
+\end{tabular}
+\end{center}
+
+
+\newpage
+
+\subsection{Matto del maiale cieco}
+
+Le due torri danno matto al re costretto in due caselle sull'ultima traversa
+
+\begin{center}
+\begin{tabular}{cccc}
+
+
+\chessboard[
+    setfen=2q2rk1/1R1R2pp/8/8/8/8/8/1K6 w - - 0 0,
+    boardfontsize=10pt,
+    tinyboard
+]
+
+&
+
+\chessboard[
+    setfen=2q2rk1/1R4Rp/8/8/8/8/8/1K6 b - - 0 0,
+    boardfontsize=10pt,
+    tinyboard,
+    addpgf={\LastMove{d7}{g7}},
+]
+
+&
+\chessboard[
+    setfen=2q2r1k/1R4Rp/8/8/8/8/8/1K6 w - - 0 1,
+    boardfontsize=10pt,
+    tinyboard,
+    addpgf={\LastMove{g8}{h8}},
+]
+
+&
+\chessboard[
+    setfen=2q2r1k/1R5R/8/8/8/8/8/1K6 b - - 0 1,
+    boardfontsize=10pt,
+    tinyboard,
+    addpgf={\LastMove{g7}{h7}},
+]
+
+
+\\ 
+
+ \ & \textbf{1 Txg7+ }   & \textbf{ 1 ..Rh8}& \textbf{2 Txh7 } e poi matto
+
+
+
+
+
+\end{tabular}
+\end{center}
+
+
+
+
+\subsection{Matto di Legal}
+
+Nel matto di Legal l'avversario inchioda il cavallo sulla donna ma chi ha il tratto sacrifica il cavallo sul pedone centrale e poi da matto con l'azione coordinata di due cavalli e alfiere se l'avversario decide di catturare la donna. In alternativa l'avversario perde l'alfiere o peggio.
+
+\begin{center}
+\begin{tabular}{cccc}
+
+
+\chessboard[
+    setfen=3qkb2/5p2/3p4/4p3/2B1P1b1/2N2N2/5P2/3QK3 w - - 0 0,
+    boardfontsize=10pt,
+    tinyboard
+]
+
+&
+
+\chessboard[
+    setfen=3qkb2/5p2/3p4/4N3/2B1P1b1/2N5/5P2/3QK3 b - - 0 0,
+    boardfontsize=10pt,
+    tinyboard,
+    addpgf={\LastMove{f3}{e5}},
+]
+
+&
+\chessboard[
+    setfen=3qkb2/5p2/3p4/4N3/2B1P3/2N5/5P2/3bK3 w - - 0 1,
+    boardfontsize=10pt,
+    tinyboard,
+    addpgf={\LastMove{g4}{d1}},
+]
+
+&
+\chessboard[
+    setfen=3qkb2/5B2/3p4/4N3/4P3/2N5/5P2/3bK3 b - - 0 1,
+    boardfontsize=10pt,
+    tinyboard,
+    addpgf={\LastMove{c4}{f7}},
+]
+
+
+\\ 
+
+ \ & \textbf{1 Cxe5! }   & \textbf{ 1 ..Axd1??}& \textbf{2 Axf7+ } 
+
+\\
+
+\chessboard[
+    setfen=3q1b2/4kB2/3p4/4N3/4P3/2N5/5P2/3bK3 w - - 0 2,
+    boardfontsize=10pt,
+    tinyboard,
+        addpgf={\LastMove{e8}{e7}},
+]
+
+&
+
+\chessboard[
+    setfen=3q1b2/4kB2/3p4/3NN3/4P3/8/5P2/3bK3 b - - 0 2,
+    boardfontsize=10pt,
+    tinyboard,
+    addpgf={\LastMove{c3}{d5}},
+]
+
+
+
+\\ 
+
+  \textbf{2 .. Re7 }   & \textbf{ 3 Cxd5\#}
+
+
+
+\end{tabular}
+\end{center}
+
+
+
+\subsection{Matto di Hook}
+
+Nel matto di Hook torre e cavallo combinano la loro azione per dare matto. A differenza dell'arabian mate, il Re non è necessariamente nell'angolo
+
+
+
+\begin{center}
+\begin{tabular}{cccc}
+
+
+\chessboard[
+    setfen=7k/7p/q6N/6P1/3R4/8/8/1K6 w - - 0 0,
+    boardfontsize=10pt,
+    tinyboard
+]
+
+&
+
+\chessboard[
+    setfen=3R3k/7p/q6N/6P1/8/8/8/1K6 b - - 0 0,
+    boardfontsize=10pt,
+    tinyboard,
+    addpgf={\LastMove{d4}{d8}},
+]
+
+&
+\chessboard[
+    setfen=3R4/6kp/q6N/6P1/8/8/8/1K6 w - - 0 1,
+    boardfontsize=10pt,
+    tinyboard,
+    addpgf={\LastMove{h8}{g7}},
+]
+
+&
+\chessboard[
+    setfen=6R1/6kp/q6N/6P1/8/8/8/1K6 b - - 0 1,
+    boardfontsize=10pt,
+    tinyboard,
+    addpgf={\LastMove{d8}{g8}},
+]
+
+
+\\ 
+
+ \ & \textbf{1 Td8+ }   & \textbf{ 1 ..Rh8g7}& \textbf{2 Tg8\# } 
+
+
+
+
+\end{tabular}
+\end{center}
+
+
+
+} %fine del gruppo
+
+
+\ifdefined\mainIncluded\else
+\end{document} 
+\fi

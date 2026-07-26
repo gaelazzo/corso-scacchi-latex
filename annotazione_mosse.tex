@@ -1,0 +1,88 @@
+\ifdefined\mytemplateincluded\else
+\documentclass{mytemplate} % Se compilato autonomamente
+\fi
+
+
+\ifdefined\mainIncluded\else
+\begin{document} 
+\fi
+
+
+% Inizio del gruppo
+{
+
+\begin{multicols}{2}
+
+\section{Annotazione delle mosse.}\label{annotazione-mosse-nel-corso-di-una-partita.}
+
+Durante una partita di torneo entrambi i giocatori devono annotare
+progressivamente le mosse giocate. Accanto ad ogni coppia di mosse è
+abitudine scrivere il n. progressivo della mossa.
+
+Iniziando con lo scrivere la prima mossa del bianco, che sarà numerata
+1), si scrive poi, accanto a questa, e separandola con una coppia di
+punti (..), la mossa del nero. Poi si va a capo e si scrive la seconda
+mossa del bianco, numerandola con 2) e così via.
+
+Ci sono vari modi di descrivere una mossa. Nei tornei si usa la
+notazione \emph{algebrica}. Questa consiste nello scrivere una lettera
+indicante il pezzo che si vuole muovere (R=Re, D=Donna, A=Alfiere,
+C=Cavallo, T=Torre, nulla = pedone) con accanto, sulla destra, la casa
+in cui si intende spostare il pezzo (casa destinazione).
+
+\emph{Per la notazione delle case della scacchiera, si faccia
+riferimento all' allegato inerente le regole degli
+scacchi.}
+
+Es. Ce4, Da1, Tb3, a4
+
+Se due pezzi uguali possono essere mossi in tale casa, è necessario
+scrivere anche la casa di origine del pezzo, prima della casa
+destinazione. E' possibile abbreviare scrivendo solo la
+colonna o la riga che discriminano il pezzo in questione.
+
+Es. Cb1c3, Ta1d1, Dh8g8, Cec4, T1d2
+
+Se il pezzo che si muove cattura un pezzo nella casa destinazione, è
+abitudine scrivere il segno "x" subito prima della casa destinazione. In
+alternativa, si può usare il simbolo ":".
+
+Es. Cxc3, Dxe5, Taxb2
+
+Nel caso in cui ad effettuare la cattura sia un pedone, si scriverà la
+lettera indicante la colonna di origine del pedone.
+
+Es. bxc3, bxc, hxg6
+
+In caso di promozione si scriverà, accanto alla mossa, il simbolo "=" e
+poi la lettera denotante il pezzo a cui si promuove.
+
+Es. h8=D, g8=T, gxh=A
+
+L' arrocco corto si indica con O-O.
+
+L'arrocco lungo si indica con O-O-O.
+
+Quando la mossa provoca uno scacco, è abitudine farla seguire dal segno
+"+".
+
+Es. Da4+, hxg+, b1=T+, Ce6+
+
+In altre nazioni, lettere diverse sono usate per indicare i pezzi. In
+particolare in Inghilterra, e nelle competizioni internazionali, si
+usano:
+
+\begin{itemize}
+\item  K= Re (King)
+\item  Q=Donna (Queen)
+\item  R=Torre (Rook)
+\item  N=Cavallo (Knife)
+\item  B=Alfiere (Bishop)
+\item  nulla=pedone (pawn)
+\end{itemize}
+
+\end{multicols}
+
+\ifdefined\mainIncluded\else
+\end{document} 
+\fi

@@ -1,0 +1,179 @@
+
+\ifdefined\mytemplateincluded\else
+\documentclass{mytemplate} % Se compilato autonomamente
+\fi
+
+\ifdefined\mainIncluded\else
+\begin{document} 
+
+
+\fi
+
+
+
+% Inizio del gruppo
+{
+
+
+\mysection{L'ultima traversa}
+
+
+L'ultima traversa è quella in cui si trova in genere il re avversario.
+Combinazioni basate sulla debolezza dell'ultima traversa sono possibili se il re avversario è imprigionato da propri pezzi e/o pedoni in tale traversa.
+Il più semplice caso lo si ha quando l'ultima traversa è lasciata senza una donna o una torre che la difenda dai pezzi pesanti. Spesso, però, anche una traversa ben controllata può essere sfruttata da un attacco ingegnoso.
+
+\subsection*{Esercizi}
+
+% Tre scacchiere affiancate
+\begin{center}
+\begin{tabular}{ccc}
+% Prima scacchiera
+\chessboard[
+    setfen=r3r1k1/3R1ppp/p3p1q1/2p5/2p5/P4Q2/1PP3PP/1K1R4 w - - 0 0,
+    boardfontsize=10pt,
+    smallboard
+]
+&
+% Seconda scacchiera
+\chessboard[
+    setfen=1r5k/3Q4/3p2rp/p1pPp3/2P1Pp2/P4R2/1q4PP/6RK b - - 0 1,
+    inverse,
+    boardfontsize=10pt,
+    smallboard
+]
+&
+% Terza scacchiera
+\chessboard[
+    setfen=1k1r4/ppnr2pp/4p3/4Q3/1q6/6P1/PP3PB1/2RR2K1 w - - 0 1,
+    boardfontsize=10pt,
+    smallboard
+]
+\\
+\textbf{Problema \#1} & \textbf{Problema \#2} & \textbf{Problema \#3} 
+\end{tabular}
+\end{center}
+
+
+\begin{center}
+\begin{tabular}{ccc}
+% Prima scacchiera
+\chessboard[
+    setfen=8/pQRq2pk/4p2p/3r1p2/3P4/P3P3/1P3PPP/6K1 b - - 0 0,
+    inverse,
+    boardfontsize=10pt,
+    smallboard
+]
+&
+% Seconda scacchiera
+\chessboard[
+    setfen=5r1k/ppp3pp/2b1p3/8/P1PPP3/2BQ4/5qPP/4R2K b - - 0 0,
+    inverse,
+    boardfontsize=10pt,
+    smallboard
+]
+&
+% Terza scacchiera
+\chessboard[
+    setfen=r1r3k1/p2qbppp/4b3/3p2P1/1pnP1P2/3Q2N1/PP1B3P/1K1NRR2 b - - 0 0,
+    inverse,
+    boardfontsize=10pt,
+    smallboard
+]
+\\
+\textbf{Problema \#4} & \textbf{Problema \#5} & \textbf{Problema \#6} 
+\end{tabular}
+\end{center}
+
+\begin{center}
+\begin{tabular}{ccc}
+% Prima scacchiera
+\chessboard[
+    setfen=5r1k/1pp3bp/3p2p1/2PPp3/1P2P3/2Q1B3/4q1PP/R5K1 b - - 0 0,
+    inverse,
+    boardfontsize=10pt,
+    smallboard
+]
+&
+% Seconda scacchiera
+\chessboard[
+    setfen=3r1b1k/pp4p1/2p1Qp2/5N2/PP2Pp2/2Pq4/5PKP/5R2 b - - 0 1,
+    boardfontsize=10pt,
+    smallboard
+]
+&
+% Terza scacchiera
+\chessboard[
+    setfen=3rn1k1/p4ppp/1p4b1/2p1Q3/2P1P3/P4P2/1B1qBP1P/1R5K w - - 0 1,
+    boardfontsize=10pt,
+    smallboard
+]
+\\
+\textbf{Problema \#7} & \textbf{Problema \#8} & \textbf{Problema \#9} 
+\end{tabular}
+\end{center}
+
+\begin{center}
+\begin{tabular}{ccc}
+% Prima scacchiera
+\chessboard[
+    setfen=r1b2r1k/ppp3pp/3b4/4Npq1/2B5/8/PPP2PPP/R2QR1K1 w - - 0 1,
+    boardfontsize=10pt,
+    smallboard
+]
+&
+% Seconda scacchiera
+\chessboard[
+    setfen=5r1k/pp5p/2p2n2/5N2/4qP2/2Q5/1PP4K/3R4 w - - 0 1,
+    boardfontsize=10pt,
+    smallboard
+]
+&
+% Terza scacchiera
+\chessboard[
+    setfen=r1b3k1/1p2rppp/3Np3/pB2n3/8/P6P/1P3PP1/3R1RK1 w - - 0 0,
+    boardfontsize=10pt,
+    smallboard
+]
+\\
+\textbf{Problema \#10} & \textbf{Problema \#11} & \textbf{Problema \#12} 
+
+\end{tabular}
+\end{center}
+
+
+\begin{center}
+\begin{tabular}{ccc}
+% Prima scacchiera
+\chessboard[
+    setfen=5rk1/6pp/8/2Q1Pp2/6n1/P1P5/1q4PP/R4RK1 w - - 0 0,
+    boardfontsize=10pt,
+    smallboard
+]
+&
+% Seconda scacchiera
+\chessboard[
+    setfen=5r1k/3b2p1/p6p/1pRpR3/1P1P4/P4pPq/5Qn1/1B4K1 w - - 0 1,
+    boardfontsize=10pt,
+    smallboard
+]
+&
+% Terza scacchiera
+\chessboard[
+    setfen=6k1/5pp1/p3p2p/3r2b1/4Q3/1P3P2/P4qPP/2B1R2K b - - 0 0,
+    inverse,
+    boardfontsize=10pt,
+    smallboard
+]
+\\
+\textbf{Problema \#13} & \textbf{Problema \#14} & \textbf{Problema \#15} 
+
+\end{tabular}
+\end{center}
+
+
+} %fine del gruppo
+
+
+\ifdefined\mainIncluded\else
+\end{document} 
+\fi

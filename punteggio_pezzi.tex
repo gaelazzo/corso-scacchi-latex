@@ -1,0 +1,141 @@
+
+\ifdefined\mytemplateincluded\else
+\documentclass{mytemplate} % Se compilato autonomamente
+\fi
+
+
+\ifdefined\mainIncluded\else
+\begin{document} 
+\fi
+
+
+
+
+\section{Posizione iniziale}
+Posizione iniziale della scacchiera.
+Nella riga più in basso abbiamo torre, cavallo, alfiere, donna, re, alfiere, cavallo, torre
+
+
+\begin{center}
+
+\newgame
+\showboard
+
+\end{center}
+
+\section{\texorpdfstring{\hfill\break
+Valore dei pezzi}{ Valore dei pezzi}}\label{punteggio-associato-ai-pezzi}
+
+
+
+\begin{multicols}{2}
+Al solo fine di avere un riferimento numerico per la
+valutazione del MATERIALE presente sulla scacchiera, si suole associare
+un valore numerico ad ogni pezzo, come segue:
+
+\begin{itemize}
+\item Donna = 10
+\item Torre = 5
+\item Alfiere = 3
+\item Cavallo = 3
+\item Pedone = 1
+
+\end{itemize}
+
+
+La donna e la torre vengono anche detti \emph{pezzi pesanti}.
+L' alfiere ed il cavallo sono detti \emph{pezzi leggeri}.
+
+Tali valori sono da intendersi solo indicativi, e la valutazione di una
+posizione non dipende solo dal valore del materiale presente sulla
+scacchiera.
+
+In particolare, accade che (in genere):
+
+Un alfiere vale più di un cavallo in posizioni di carattere aperto,
+ossia quando l' alfiere ha buona capacita di movimento da
+una parte all' altra della scacchiera.
+
+La coppia degli alfieri vale più di 6, purché si riesca ad attivarli
+entrambi.
+
+Un cavallo vale più di un alfiere in posizioni di carattere chiuso,
+ossia quando l' alfiere non ha modo di dominare la
+scacchiera, perché ostacolato dai pedoni di una o
+dell' altra parte.
+
+Una donna vale meno di tre pezzi leggeri ed un pedone se i tre pezzi
+occupano posizioni attive e sono ben coordinati tra loro, ossia se la
+donna non può minacciare alcuno di essi.
+
+Una donna vale più di tre pezzi leggeri ed un pedone se i tre pezzi sono
+scoordinati o non riescono a raggiungere delle posizioni attive. Lo
+stesso discorso vale per donna contro torre, alfiere e due pedoni.
+
+
+Un pedone acquista più valore man mano che s' avvicina
+alla settima traversa, specie se non vi sono pedoni avversari che lo
+ostacolino nel cammino. Questo accade perché
+l' avversario deve spendere delle energie per bloccarlo
+od eliminarlo prima che esso raggiunga la promozione.
+
+E' noto che due pedoni uniti in sesta traversa, col
+tratto, vincono contro una torre in qualsiasi posizione, purché il re
+avversario sia sufficientemente lontano.
+
+Al fine dei cambi sulla scacchiera, è preferibile valutare un pezzo
+centralizzato più di un pezzo collocato al bordo della scacchiera.
+Analogamente un pezzo attivo deve essere valutato più di un pezzo che ha
+poca mobilità o che si trovi impossibilitato a creare minacce.
+
+Diciamo che un pezzo è attivo quando occupa o controlla case importanti
+della scacchiera, o se effettua minacce rilevanti, che costringono
+l' avversario a giocare delle mosse che non rientrano nei
+suoi piani naturali di gioco.
+
+E' ovvio che per vincere è necessario dare scacco
+matto, e quindi bisogna fare in modo da trovarsi con il materiale
+sufficiente a poterlo dare.
+
+Si precisa che è impossibile dare scacco matto se ci si trova nelle
+seguenti circostanze:
+
+\begin{itemize}
+\item  Re contro Re (ovvio no?);
+\item  Re e alfiere contro Re;
+\item  Re e cavallo contro Re;
+\item  Re e due cavalli contro Re;
+\item  Re e alfiere contro Re e alfiere dello stesso colore  dell' altro.
+\end{itemize}
+
+Si fa inoltre presente che è possibile dare scacco matto nei casi:
+
+\begin{itemize}
+\item   Re e due cavalli contro Re e pedone (!)
+\item  Re e due alfieri contro Re
+\item  Re, cavallo e alfiere contro Re
+\item  Re e torre contro Re
+\item  Re torre e alfiere contro Re e torre.
+\item  Re e pedone contro Re (solo se si riesce a promuovere il pedone a  torre o a donna).
+\end{itemize}
+
+Si ricorda che è necessario dare scacco matto entro 50 mosse
+dall' ultima mossa di pedone. Per taluni tipi di finale
+l' organizzazione del torneo può prevedere la possibilità
+di estendere tale numero di mosse. Ad esempio, ciò può riguardare i
+finali di:
+
+\begin{itemize}
+\item Re, torre e alfiere contro Re e torre;
+\item Re e due cavalli contro Re e pedone;
+\item Re donna e pedone in settima contro Re e donna.
+\end{itemize}
+
+Ovviamente è più facile dare scacco matto se si ha maggiore quantità di
+materiale contro il solo Re.
+
+\end{multicols}
+
+\ifdefined\mainIncluded\else
+\end{document} 
+\fi

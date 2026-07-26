@@ -1,0 +1,311 @@
+
+\ifdefined\mytemplateincluded\else
+\documentclass{mytemplate} % Se compilato autonomamente
+\fi
+
+\ifdefined\mainIncluded\else
+\begin{document} 
+
+
+\fi
+
+
+
+% Inizio del gruppo
+{
+\mychapter{Inchiodatura strategica}
+\begin{multicols}{2}
+
+Secondo Nimzowitsch, l'inchiodatura è un'arma di restrizione. Non dobbiamo vedere il pezzo inchiodato come una cattura immediata, ma come un'area di paralisi dello schieramento nemico.
+Inoltre l'effetto paralizzante dell'inchiodatura non è solo un fatto geometrico, ma esercita una pressione psicologica. Il difensore, terrorizzato dall'idea di perdere il pezzo di valore "retrostante", spesso smette di cercare controgioco e si limita a una difesa passiva.
+
+Per questo motivo, l'inchiodatura è spesso più forte della cattura stessa. Una volta catturato il pezzo, la tensione sparisce; finché l'inchiodatura permane, l'avversario deve dedicare risorse costanti (anche mentali) a quel punto.
+
+\mysubsection{Il difensore apparente}
+Un pezzo totalmente inchiodato perde ogni capacità difensiva. Spesso dimentichiamo che esso non può proteggere le case vicine.
+
+
+\mysection{Intensificare la pressione}
+
+Consideriamo la manovra classica: inchiodare un Cavallo con un Alfiere e poi attaccarlo con un pedone.
+
+\newchessgame[setfen=r1bqk2r/pppp1ppp/2n2n2/4p3/1bB1P3/2N2N2/PPPP1PPP/R1BQK2R w KQkq - 0 1]
+\mainline{1. d3 d6  2. Bg5} 
+\chessboardTiny
+
+Il Cavallo in f6 è ora un difensore fantasma: non controlla più d5 né e4.
+
+
+Il Nero gioca \mainline{2... h6}. Qui il Bianco non deve cambiare:
+\variation{3. Bxf6 }libera il Nero. 
+Invece \mainline{3. Bh4} mantiene l'inchiodatura. Se il Nero prova a liberarsi con \mainline{3... g5}, crea debolezze permanenti sul lato di Re.
+
+\xskakcomment{$\withidea$} \textit{L'idea è costringere l'avversario a indebolirsi per rompere l'inchiodatura.}
+
+\mysection{Haken-Giese}
+\newchessgame
+
+\mainline{1. e4 e6 2. d4 d5 3. exd5 exd5 4. Nf3 Bd6 5. Bd3 Nf6 6. h3 O-O 7. O-O h6}
+\chessboardTiny
+Il tema dell'inchiodatura sembra essere stato abbandonato, ma h3 e h6 sono due segnali di attacco che saranno usati per proseguire la partita.
+
+\mainline{8. Nc3 c6 9. Ne2 Re8 10. Ng3 Ne4}
+\chessboardTiny
+L'avamposto, ora intorno a questo cavallo si svolgerà una battaglia.
+
+\mainline {11. Nh5}
+l'idea di questa mossa è spingere il N a indebolirsi ulteriormente con g6 e poi ritrovarsi con h6 debole
+
+\mainline{11... Nd7 12. c3 Ndf6 13. Nh2 Qc7 14. Nxf6+ Nxf6 15. Nf3 Ne4}
+\chessboardTiny
+
+\mainline{ 16. Bc2 Bf5 17. Nh4 Bh7 18. Be3 g5 19. Nf3 f5 20. Re1 Re7 21. Nd2 f4 22. Nxe4 dxe4 23. Bd2 Rae8 24. c4 c5 25. Bc3 Bg6 $15}
+\chessboardTiny
+Il tema dell'inchiodatura ricompare perché grazie a h3 ora il Nero minaccia h5 e poi g4. 
+Il seguito non è rilevante ai fini del tema, ma lo riporto per completezza \mainline{26. Qg4 cxd4 27. Bxd4 Be5 28. Bxe5 Rxe5 29. Qd1 Rd8 30. Qb1 Rd2 31. Bxe4 Qc5 32. Bd5+ Kg7 33. Qc1 Qxf2+ 34. Kh1 Rexd5 \xskakcomment{ 0-1} }
+
+
+
+\mysection{Il gioco contro l'inchiodatura }\label{il-gioco-contro-linchiodatura}
+
+Le inchiodature avvengono in genere in momenti puramente tatttici; a volte però la sola minaccia di un'inchiodatura può provocare degli
+indebolimenti, che si ripercuotono poi sul finale della partita.
+
+Chi inchioda un pezzo cerca di guadagnarlo accumulando attacchi su esso, o decimando i difensori dello stesso. Spesso l`attacco di un pezzo
+inchiodato da parte di un pedone ha un effetto decisivo.
+
+Es.
+\newchessgame[setfen=7k/6p1/8/7n/8/8/6P1/1KR5 w - - 0 0]
+\chessboardTiny
+\mainline{1.Rh1 g6 2.g4}
+
+
+oppure:
+\newchessgame[setfen=1k6/1rr5/1p1Q4/bP6/8/R7/8/6K1 w - - 0 0]
+\chessboardTiny
+\mainline{1. Rxa5 bxa5 2. b6}
+
+
+\mysection{Le combinazioni di cambio sulla casa di inchiodatura}\label{le-combinazioni-di-cambio-sulla-casa-di-inchiodatura}
+
+L'attaccante può avere interesse ad effettuare un cambio sulla casa
+inchiodata per due motivi:
+
+\mysubsection{sostituire un pezzo totalmente inchiodato con uno
+  semi-inchiodato}
+ Es.
+\newchessgame[setfen=5bk1/5ppp/8/5P1N/8/8/8/3K2R1 w - - 0 1]
+\chessboardTiny
+\mainline{1.Nxg7 Bxg7 2.f6}
+
+  
+  
+  
+\mysubsection{  per guadagnare un tempo, ed impedire che il difensore si organizzi}
+
+  Es.(Morhpy-Herzog)
+
+\newchessgame
+\mainline{1.e4 e5 2. Nf3 d6 3. d4 Bg4 $2 4. dxe5 Bxf3 5. Qxf3 dxe5 6. Bc4 Nf6 7. Qb3 Qe7 8. Nc3}
+\variation{8. \xskakcomment{$\betteris$} Qxb7}
+\chessboardTiny
+\mainline{8... c6 9. Bg5 b5 10. Nxb5 cxb5}
+(\variation{\xskakcomment{$\betteris$}  10...Qb4})
+\mainline{ 11. Bxb5+ Nbd7 12. O-O-O Rd8 13. Rxd7 Rxd7 14. Rd1 Qe6 15. Bxd7+ Nxd7}
+Qui il cavallo è inchiodato in un certo senso, perché protegge la casa d8 dall'ingresso della torre.
+\mainline{ 16. Qb8+ Nxb8 17. Rd8#}
+
+
+
+
+Abbiamo visto ora l'inchiodatura dal punto di vista dell'attaccante;
+vediamola dal punto di vista del difensore, e quali sono i comportamenti
+che può avere:
+
+\mysection{L'interrogatorio (A)}\label{linterrogatorio-a}
+
+Avviene, ad esempio, se il N inchioda il Cf3 con Ag4 (o il B inchioda il
+Cf6 con Ag5), ed il B gioca h3, e, su ..h5, g4.
+
+L'interrogatorio indebolisce la posizione e quindi deve essere giocato solo in cambio di un compenso diverso. Si deve evitare di effettuare un
+interrogatorio se l'avversario ha modo di aprire il centro; viceversa, se il centro è saldamente bloccato, l'alfiere che viene scacciato si va
+a collocare in una posizione passiva, e l'avversario dovrà sprecare dei tempi per riportarlo in gioco (è questo il compenso). Ricordarsi inoltre
+che è più semplice difendere un'ala di Re indebolita se si ha un centro compatto.
+
+Si può concludere quindi che l'interrogatorio, che apparentemente riguarda solo un'ala, dipende in realtà dal centro.
+
+\mysection{Ignorare la minaccia o il permettere che l'ala venga rovinata(B)}\label{ignorare-la-minaccia-o-il-permettere-che-lala-venga-rovinata-b}
+
+E' possibile se si è sicuri di poter divenire attivi al centro, così da poter rispondere ad un eventuale attacco sull'ala con un contrattacco al
+centro. A tal proposito bisogna ricordare che non bisogna mai operare una diversione sull'ala se questo compromette il controllo sul centro, a
+meno che non si è sicuri che l'attacco avrà esito decisivo
+
+Un’inchiodatura sull’ala è corretta solo se il centro è stabile. 
+Se il centro è chiuso, le inchiodature sono più minacciose, mentre se il centro è aperto, possono essere spesso ignorate.
+
+
+\subsubsection{Le riserve accorrono per schiodare in modo pacifico(C)}\label{le-riserve-accorrono-per-schiodare-in-modo-pacifico-c}
+
+Es.
+\newgame
+\mainline{1. e4 e5 2. Nf3 Nf6 3. Nc3 Nc6 4. Bb5 Bb4 5. O-O O-O 6. d3 d6 7. Bg5 Bxc3 8. bxc3 Qe7}
+\chessboardTiny
+Ora il N effettua la manovra Cc6-d8-e6, e se l'alfiere si ritira in h4
+segue Ce6-f4-g6, e se Ag5, allora h6.
+
+Oppure:
+
+\newgame
+\mainline{1. e4 e5 2. Nf3 Nf6 3. Nxe5 d6 4. Nf3 Nxe4 5. d4 Be7 6. Bd3 Nf6 7. O-O Bg4 8. Re1}
+\chessboardTiny
+seguita da Cb1-d2-f1-g3 e quindi h3 (o anche h3 prima)
+
+Bisogna operare in questo modo ricordandosi che
+
+\begin{itemize}
+\item
+  la schiodatura deve avvenire nel modo più rapido possibile
+\item
+  le truppe accorse devono essere ricompensate con la possibilità di
+  avvicinarsi a qualche punto importante dello schieramento nemico
+\end{itemize}
+
+
+\mysection{Inchiodatura "Incrociata" (Cross-pin)}
+Questo è un tema tattico e strategico micidiale. Si verifica quando un pezzo che sta effettuando un'inchiodatura viene a sua volta inchiodato su un'altra linea.
+Ad esempio:
+Un Alfiere inchioda un Cavallo sulla Donna, ma una Torre avversaria si piazza sulla colonna dell'Alfiere, inchiodandolo sul proprio Re.
+L'inchioodatura incrociata può essere a volte un mezzo tattico per liberarsi di una inchiodatura.
+
+
+\mysection{Manovre riservandosi (A), (B) o (C)}\label{manovre-riservandosi-a-b-o-c}
+
+Sono manovre che richiedono molta tecnica.
+
+Può succedere che per eliminare l'inchiodatura si possa:
+
+\begin{itemize}
+\item
+  interporre un pezzo nel corridoio tra il pezzo inchiodato e quello
+  retrostante
+\item
+  se il pezzo retrostante non è molto importante, può bastare difenderlo
+  sufficientemente
+\item
+  fare fuggire il pezzo retrostante
+\end{itemize}
+
+
+\mysubsection{Trasformazione dell’inchiodatura}
+
+Un’inchiodatura raramente è fine a sé stessa. Può trasformarsi in:
+
+\begin{itemize}
+\item guadagno di tempo
+\item debolezza strutturale
+\item apertura di linee
+\item attacco al Re
+\end{itemize}
+
+
+\mysubsection{Principi operativi}
+\begin{itemize}
+\item Non avere fretta di catturare il pezzo inchiodato
+\item Accumula pressione
+\item Costringi indebolimenti
+\item Trasforma il vantaggio
+\item Se sei in difesa: reagisci al centro o contro-inchioda
+\end{itemize}
+
+
+
+\mysection{Il cambio}\label{il-cambio}
+
+Esaminiamo alcuni motivi che possano rendere conveniente operare un
+cambio:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\item
+  Per combinazioni di tempo
+
+  \begin{enumerate}
+  \def\labelenumii{\alph{enumii})}
+  \item
+    In fase di apertura\\
+    per non perdere tempo con una ritirata o con una mossa difensiva
+  \item
+    nel mediogioco\\
+    per occupare, o aprire una linea senza perdite di tempo
+  \end{enumerate}
+\item
+  Con il cambio eliminiamo un difensore\\
+  Un difensore può essere un pezzo che protegge un pedone che ostruisce
+  una colonna aperta, un pezzo che aiuta un bloccatore, un pezzo che si
+  prepara a sostituire l'avamposto, un pezzo che difende un punto
+  strategico, o un pezzo che impedisce particolari manovre, quali :
+
+  \begin{enumerate}
+  \def\labelenumii{\alph{enumii})}
+  \item
+    l'avvicinamento al Re
+  \item
+    l'ingresso delle torri in settima
+  \end{enumerate}
+\item
+  Cambiamo un pezzo che è comunque destinato a soccombere, per vendere
+  la pelle al prezzo più alto possibile
+\end{enumerate}
+
+Diamo inoltre le seguenti indicazioni generali:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\item
+  le semplificazioni favoriscono il giocatore in vantaggio di materiale,
+  e quindi si può \emph{minacciare} il cambio per distogliere
+  l'avversario da posizioni forti
+\end{enumerate}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\item
+  si può cambiare per difendere una posizione forte e sgomberarla dai
+  pezzi avversari
+\end{enumerate}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\item
+  se si ha una posizione forte in una colonna, è in genere sufficiente
+  avanzarvi per costringere l'avversario a cambiare (o indebolirsi), per
+  evitare la nostra irruzione
+\end{enumerate}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\item
+  i punti deboli tendono a cambiarsi l'un l'altro, ossia a volte invece
+  di difendere i propri pedoni o punti deboli si preferisce attaccare
+  quelli dell'altro, col risultato che ognuno cattura i pedoni deboli
+  dell'altro
+\end{enumerate}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\item
+  i cambi favoriscono chi difende\\
+  Infatti sarà difficile, ad es., effettuare un attacco sul Re se si
+  sono semplificati quasi tutti i pezzi
+\end{enumerate}
+
+
+
+\end{multicols}
+
+} %fine del gruppo
+
+
+\ifdefined\mainIncluded\else
+\end{document} 
+\fi

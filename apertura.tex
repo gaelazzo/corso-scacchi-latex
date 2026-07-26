@@ -1,0 +1,195 @@
+
+\ifdefined\mytemplateincluded\else
+\documentclass{mytemplate} % Se compilato autonomamente
+
+\fi
+
+
+
+
+\ifdefined\mainIncluded\else
+\begin{document} 
+
+\fi
+
+
+
+
+% Inizio del gruppo
+{
+
+\mychapter{Apertura}
+
+\begin{multicols}{2}
+
+\mysection{L' apertura}\label{lapertura}
+
+L' apertura è la fase iniziale di una partita di scacchi.
+Durante l' apertura entrambi i giocatori cercheranno di
+sviluppare più pezzi possibile e mettere il Re in una posizione sicura.
+Questo è vero almeno come indicazione generale.
+
+IL GIOCO E'{} SVILUPPATO QUANDO TUTTI I PEZZI SONO
+SVILUPPATI.
+
+Le mosse di pedone non sono considerate come mosse di sviluppo, ma solo
+un {aiuto} per lo sviluppo. Se fosse possibile sviluppare i pezzi
+senza mosse di pedone, quello sviluppo sarebbe quello giusto.
+
+Purtroppo un tale sviluppo è inattuabile, poiché il centro di pedoni
+avversario respingerebbe i nostri pezzi già sviluppati. Per questo
+motivo si deve creare innanzitutto un centro di pedoni per rendere
+sicuro lo sviluppo dei pezzi.
+
+Chiamiamo centro il piccolo quadrato e4-d4-e5-d5.
+
+Ecco un esempio di un tentativo di sviluppo senza mosse di pedone :
+
+
+
+\newgame
+
+\mainline{1. Nf3 Nc6 2. e3 e5 3. Nc3 Nf6 4. Bc4 d5 5. Bb3 d4}
+
+\par
+\setchessboard{boardfontsize=10pt}
+
+\begin{center}
+\scalebox{0.75}{\showboard}
+\end{center}
+
+
+ ed il bianco ha una posizione scomoda.
+
+
+
+Avendo il vantaggio di sviluppo come uno degli obiettivi da conseguire, a volte è opportuno effettuare un cambio di pedoni per ottenere il
+guadagno di un tempo. Tipico esempio è l' apertura scandinava :
+
+\newgame
+
+\mainline{1. e4 d5 2. exd5 Qxd5 3. Nc3!}
+
+\begin{center}
+\scalebox{0.75}{\showboard}
+\end{center}
+
+
+
+Se vi è la minaccia che lo sviluppo venga impedito, è spesso utile
+effettuare una liquidazione (=semplificazione, serie di cambi) al centro
+per poter poi giocare mosse di sviluppo o di liberazione.
+
+Non è necessario occupare immediatamente il centro: a volte è possibile
+controllarlo (con dei pezzi), ed eventualmente preparare adeguatamente
+una rottura centrale (spinta di uno o più pedoni centrali che porta ad
+una apertura della posizione).
+
+Comunque è sempre necessario operare una politica di limitazione della
+mobilità dei pedoni avversari.
+
+Durante l' apertura è sbagliato cercare di guadagnare dei
+pedoni, ad eccezione di quelli centrali, che vanno sempre catturati
+quando questo possa avvenire senza rischio.
+
+Tale è l' importanza del vantaggio di sviluppo, che
+esistono aperture in cui uno dei giocatori (in genere quello col Bianco)
+offre un pedone (lo \emph{sacrifica}) al solo scopo di sviluppare i
+propri pezzi in maniera più rapida o agevole. In questi casi chi offre
+il pedone si dice che \emph{gioca di gambetto}, ed il giocatore che
+decide di accettare il pedone non deve mai sottovalutare
+l' iniziativa momentaneamente ceduta
+all' avversario, e prepararsi, a volte, a restituire il
+pedone, pur di ristabilire l' equilibrio di sviluppo e di
+controllo del centro.
+
+Ci sono poi altre aperture in cui uno dei due giocatori sacrifica un
+pedone per privare l' avversario della possibilità di
+arroccare.
+
+Tutte queste considerazioni dovrebbero indurre:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi})}
+\item
+  a non muovere uno stesso pezzo più volte nel corso
+  dell' apertura
+\item
+  a non sviluppare pezzi dove possano essere cacciati
+  dall' avversario con mosse naturali o comode di
+  sviluppo
+\item
+  a non trascurare in nessun caso il controllo o
+  l' occupazione del centro
+\item
+  a sviluppare i pezzi nelle posizioni in cui controllano case centrali
+  e dove è più facile smistarli per porli in altre case di vitale
+  importanza.
+\end{enumerate}
+
+Le aperture sono classificate in tre grandi categorie : giochi aperti,
+giochi semiaperti e giochi chiusi.
+
+Le partite di gioco aperto sono quelle in cui le prime mosse sono 1
+e4..e5
+
+Le partite di gioco semiaperto sono quelle in cui la prima mossa del
+Bianco è e4, ed il Nero risponde con una mossa diversa da 1 .. e5.
+
+Le partite di gioco chiuso sono quello in cui la prima mossa del Bianco
+non è e4.
+
+Di recente Anatolij Karpov (ex campione mondiale di scacchi) ha
+introdotto una nuova classificazione all' interno dei
+giochi chiusi, chiamando giochi chiusi quelli che iniziano in modo
+simmetrico (1 d4..d5, 1 c4..c5, 1 Cf3..Cf6) e semi-chiusi gli altri.
+
+Per chi inizia a giocare a scacchi, è consigliabile prendere confidenza
+con partite di gioco aperto, in cui i motivi tattici prevalgono sin
+dalle prime mosse.
+
+È bene non perdere troppo tempo nello studio delle aperture. Lo scopo
+primario dovrebbe essere (almeno all'inizio della
+carriera scacchistica) uscire dall'apertura con una
+posizione giocabile, e poi fare valere le proprie capacità nel
+mediogioco, che è la fase successiva della partita.
+
+Per affrontare degnamente un torneo di livello sociale il mio personale
+consiglio è di prepararsi solo le linee generali di
+un'apertura e di un paio di difese, senza pretendere di
+passare in vantaggio semplicemente ricordando le mosse.
+
+Tutto ciò cambia sostanzialmente quando si passa a livelli magistrali e
+a competizioni internazionali, in cui se si vuole evitare di studiarsi
+degli schemi predefiniti di apertura, bisogna come minimo crearsene dei
+propri.
+
+Durante l' apertura bisogna cercare di avere (sin
+dall' inizio) un piano di sviluppo per TUTTI i pezzi, ed
+evitare di disporre dei pezzi in modo che intralcino il proseguimento
+dello sviluppo.
+
+Questo è il primo obbiettivo da perseguire per un principiante :
+imparare a disporre i pezzi organicamente ed armoniosamente. Anche per
+questo si consiglia, almeno all' inizio, di evitare
+partite di tipo chiuso, in cui la collocazione dei pezzi richiede molta
+più attenzione, e ci sono problemi da valutare (quali il blocco, le
+possibilità di controgioco, la potenziale passività dei pezzi) che
+assumono una maggiore importanza e divengono più difficili da risolvere.
+
+È molto importante capire l' efficacia
+dell' arrocco come mossa di sviluppo e di difesa. I
+giocatori in erba spesso tendono a sottovalutare tale mossa, e spesso
+per questo motivo si ritrovano in posizioni senza speranza dopo poche
+mosse senza riuscire a capirne il motivo.
+
+
+\end{multicols}
+
+
+} %fine del gruppo
+
+
+\ifdefined\mainIncluded\else
+\end{document} 
+\fi

@@ -1,0 +1,173 @@
+
+\ifdefined\mytemplateincluded\else
+\documentclass{mytemplate} % Se compilato autonomamente
+\fi
+
+\ifdefined\mainIncluded\else
+\begin{document} 
+
+
+\fi
+
+
+
+% Inizio del gruppo
+{
+\newpage
+\begin{multicols}{3}
+\mychapter{Finali di torre}
+Sono senz'altro i finali più comuni e sono spesso molto complessi e per padroneggiarli occorre molto studio.
+Vedremo alcune posizioni chiave senza la pretesa di coprire l'argomento interamente.
+
+
+
+
+\mysection{Torre contro pedone}
+Spesso, la torre vince contro un pedone ma ci sono casi in cui questo è impossibile.
+
+\mysubsection{Esempio 1}
+
+\newchessgame[setfen=8/8/1KP5/3r4/8/8/8/k7 w - - 0 1]
+\chessboardTiny 
+Questa posizione è vinta per il bianco. Ma si noti che con il Re nero in b1 la posizione sarebbe patta avendo il N la possibilità di forzare un perpetuo con la torre spostandolo in a2-b2 minacciando l'infilata in c2 ove il Re bianco andasse sulla colonna c.
+Il bianco vince con
+\mainline{1.c7 Rd6+ 2.Kb5 Rd5+ 3. Kb4 Rd4+}
+si noti come se il Re bianco va sulla colonna a in questa fase, il N cattura il pedone spostandosi sulla colonna c con la torre. Viceversa se il Re bianco va sulla colonna c, il N può andare in d1 e poi dare l'infilata a Re e donna in c1.
+\mainline{4.Kb3 Rd3 5. Kc2! Rd4} 
+il N tenta un trucco
+\chessboardTiny 
+
+\mainline{6. c8=R!}
+se \variation{6. c8=Q Rc4! 7.Qxc4} con stallo
+
+\mainline{6... Ra4 7.Kb3}
+\chessboardTiny 
+ e il B vince con la doppia minaccia di guadagnare la torre o dare matto di torre in c1.
+
+
+\mysubsection{Esempio 2}
+\newchessgame[setfen=3R4/4K3/8/5kp1/8/8/8/8 w - - 0 0]
+\chessboardTiny 
+Il B può vincere in vari modi, vediamo il più semplice
+\mainline{1.Kd6 g4 2.Kd5 Kf4 3.Kd4 Kf3} (se \variation{3... g3 4.Rf8+} e  poi il B entra col Re in e3)
+\mainline {4. Kd3 g3} (oppure \variation{4... Kf2 5. Rf8+ Kg2 6. Ke2} etc) 
+\chessboardTiny 
+\mainline{5.Rf8+ Kg2 6.Ke2 Kg1 7. Kf3 g2 8.Rg8 Kh1}
+\chessboardTiny 
+\mainline{9. Kf2!} e vince
+
+
+
+\mysubsection{Esempio 3}
+Esaminiamo una posizione molto simile alla precedente, ma con la torre in a6.
+\newchessgame[setfen=8/4K3/R7/5kp1/8/8/8/8 w - - 0 1]
+\chessboardTiny 
+\mainline{1.Rf6+ Ke4!} la torre blocca la strada al proprio Re
+\mainline{2. Rg6 Kf4 3.Kf6}  con patta
+\chessboardTiny
+
+oppure \variation{3.Ke6 g4 4.Kd5 g3 5. Kd4 Kf3} e il N patta
+o ancora \variation{2. Kd6 g4 3.Kc5 g3 4.Rg6 Kf3 5.Kd4 g2} sempre patta.
+
+\mysubsection{Esempio 4}
+\newchessgame[setfen=K7/R7/5k2/6p1/8/8/8/8 w - - 0 0]
+\chessboardTiny 
+Qui il bianco vince con una manovra tipica di questi finali e che vale la pena di imparare.
+\mainline{1. Ra5 Kg6 } 
+Il piano del bianco è: rimanere sulla quinta traversa con la torre per impedire al N di avanzare il pedone e appena il N spinge il pedone in sesta traversa, giocare la torre in a6 e poi catturare il pedone alla successiva. Ad esempio \variation{1... g4 2.Kb7 g3 3.Ra3!} e il pedone non può essere salvato.
+\mainline{2.Kb7 Kh5 3.Kc6 Kg4} 
+\chessboardTiny 
+se \variation{3... Kh4 4.Kd5 g4 5.Ke4 g3 6.Kf3} vince subito perché il N non può giocare il Re in h3 per via del matto di torre in h5
+\mainline{4. Kd5 Kf3 5.Ke5 g4 6.Ra3} 
+\chessboardTiny  
+e vince perché il Re bianco enterà in f4 e catturerà il pedone.
+
+
+\mysubsection{Esempio 5}
+\newchessgame[setfen=8/8/8/8/3K4/1p4R1/k7/8 w - - 0 0]
+\chessboardTiny 
+In questo caso la partita è patta, a causa della cattiva posizione della torre bianca.  Ad esempio:
+\mainline{1.Kc3 b2 2.Rg2} (oppure \variation{2.Rg8 b1=N+} patta) \mainline{2... Ka1 3.Rxb2} stallo
+
+Ma se nella posizione considerata la torre bianca  fosse in g8:
+\newchessgame[setfen=6R1/8/8/8/3K4/1p6/k7/8 w - - 0 1]
+\chessboardTiny 
+
+il B vincerebbe facilmente con \mainline{1.Kc3 b2 2.Ra8+ Kb1 3.Rb8 Ka1 4.Kc2!} e vince, ovviamente non \variation{4.Rxb2} con stallo
+
+
+
+\mysection{Torre contro torre e pedone}
+
+\mysubsection{Regole generali}
+In generale due principi sempre validi nei finali di torre contro pedone sono
+\begin{itemize}
+\item Il pedone passato deve essere protetto dal Re e bisogna cercare di tenere il Re avversario più lontano possibile, tagliandolo fuori con la Torre
+\item La torre dell'attaccante o del difensore è meglio piazzata se si trova dietro al pedone, per sostenerne l'avanzata o per impedirla.
+\end{itemize}
+
+\subsection{Posizioni elementari}
+Queste posizioni sono basiche ma spesso si trovano alla fine di altre sequenze, per cui è bene comprenderle.
+
+\newchessgame[setfen=4kr2/8/4K3/8/8/8/1R6/8 w - - 0 0]
+\chessboardTiny 
+Qui il B vince a prescindere da chi abbia il tratto
+
+\newchessgame[setfen=8/8/r7/4k3/8/4K3/7R/8 w - - 0 0]
+\chessboardTiny 
+Qui il B vince con \mainline{1.Rh5+} e poi infilando il Re con la torre in h6.
+
+
+\mysubsection{matto di Lucena}
+\newchessgame[setfen=4k2K/6P1/8/8/8/8/7r/5R2 w - - 0 1]
+\hidemoves{1.Kg8}
+\chessboardTiny 
+\mainline{1... Ke7}
+La torre nera non può abbandonare la colonna h altrimenti la occuperebbe il bianco che poi giocherebbe Th8 e poi Rh7.
+Cercare di evadere con Tf7+ Re8 Th8+ Re7 non servirebbe a nulla.
+\mainline  {2. Re1+ Kd7} a Rf6  o Rd6 seguirebbe Rf8 perché il N non controllerebbe più la casa e8. Ad esempio \variation{2...Kd6 3.Kf8 Rf2+ 4.Ke8 Rg2 5.Re7} e poi Kf8.
+\mainline {3. Re4!} è il primo passo per costruire il cosiddetto ``ponte''
+\chessboardTiny 
+\mainline{3... Rh1 4.Kf7 Rf1+ 5. Kg6 Rg1+ 6.Kf6 Rf1+ 7.Kg5 Rg1+ 8.Rg4!}
+\chessboardTiny 
+A questo serviva il ponte. Il Bianco vince.
+
+\mysubsection{Studio di Philidor 1777}
+\newchessgame[setfen=4k3/7R/8/4P3/5K2/8/8/r7 w - - 0 0]
+\hidemoves{1.Kf5}
+\chessboardTiny
+
+\mainline{1... Ra6!}
+Il N impedisce l'avanzata del Re e poter rispondere agli scacchi di Torre muovendo il Re in e7-e8. Se si dovesse presentare la possibilità, cambierà le torri pattando il finale di pedoni.
+\mainline{2. Rb7 Rc6 3.Ra7 Rb6 4.e6}
+\chessboardTiny
+Adesso il B minaccia 5.Rf6
+\mainline{4... Rb1!}
+e il N patterà dando scacco perpetuo ora che il B non si può più rifugiare davanti al pedone e.
+
+
+\mysubsection{Situazione chiave}
+\newchessgame[setfen=R3K3/6k1/4P3/8/8/8/1r6/8 w - - 0 1]
+\hidemoves{1.Ke7}
+\chessboardTiny
+Il B vince, ad esempio con 
+\mainline{1...  Rb1 2. Ke8 Rh1 3. Ra7+ Kf6 4. e7 Rh8+ 5. Kd7 Kf7 6. Ra1}
+\chessboardTiny
+
+Oppure con 
+\newchessgame[setfen=R3K3/6k1/4P3/8/8/8/1r6/8 w - - 0 1]
+\hidemoves{1.Ke7}
+\mainline{1... Rb7+ 2. Kd6 Rb6+ 3. Kd7 Rb7+ 4. Kc6 Re7 5. Kd6 Rb7 6. e7}
+\chessboardTiny
+
+
+
+
+\end{multicols}
+
+} %fine del gruppo
+
+
+\ifdefined\mainIncluded\else
+\end{document} 
+\fi

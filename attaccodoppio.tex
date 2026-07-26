@@ -1,0 +1,216 @@
+
+\ifdefined\mytemplateincluded\else
+\documentclass{mytemplate} % Se compilato autonomamente
+\fi
+
+\ifdefined\mainIncluded\else
+\begin{document} 
+
+
+\fi
+
+
+
+% Inizio del gruppo
+{
+
+
+\mysection{L'attacco doppio}
+
+L'\textbf{attacco doppio} è un attacco simultaneo a due pezzi nemici. Un pezzo particolare che può portare questo attacco è il cavallo, con la cosiddetta forchetta di cavallo, che sarà però oggetto di un'altra lezione. Ogni pezzo però può potenzialmente portare attacchi doppi, persino il pedone. Spesso negli spazi aperti è la regina a poter effettuare questo genere di attacchi, potendosi muovere più liberamente. Tuttavia anche l'alfiere, la torre e persino il Re possono sferrare un attacco doppio.
+
+E' da notarsi che una variante di un attacco doppio può prevedere la contemporanea minaccia di matto con la minaccia della presa di un pezzo da un'altra parte della scacchiera.
+
+
+\subsection*{Esercizi}
+
+% Tre scacchiere affiancate
+\begin{center}
+\begin{tabular}{ccc}
+% 1
+\chessboard[
+    setfen=5k2/pb1q1p1p/1p6/6R1/3p4/8/PP4PP/R2N3K b - - 0 0,
+    inverse,
+    boardfontsize=10pt,
+    smallboard
+]
+&
+% 2
+\chessboard[
+    setfen=r1bq1rk1/pp1n1ppp/1b3n2/2pNp3/4P3/3B4/PPPBNPPP/R2QK2R b KQ - 0 0,
+    inverse,
+    boardfontsize=10pt,
+    smallboard
+]
+&
+% 3
+\chessboard[
+    setfen=3rk1nr/1pp2pbp/p1b5/3Np3/2N1P1pq/8/PPP2PPP/R1BQR1K1 b k - 0 1,
+    inverse,
+    boardfontsize=10pt,
+    smallboard
+]
+\\
+\textbf{Problema \#1} & \textbf{Problema \#2} & \textbf{Problema \#3} 
+\end{tabular}
+\end{center}
+
+
+\begin{center}
+\begin{tabular}{ccc}
+% 4
+\chessboard[
+    setfen=r2q1rk1/pp1bbppp/1np2n2/8/3N4/1N1Q2PP/PP2PPBK/R1B2R2 b - - 0 0,
+    inverse,
+    boardfontsize=10pt,
+    smallboard
+]
+&
+% 5
+\chessboard[
+    setfen=4r1k1/2p3p1/pp2q2p/4p1b1/1P5N/6QP/1PP3P1/5R1K b - - 0 0,
+    inverse,
+    boardfontsize=10pt,
+    smallboard
+]
+&
+% 6
+\chessboard[
+    setfen=2k1n3/1pb2p2/p1p4p/8/2P2P1P/2N2RB1/PPP3r1/2K5 b - - 0 0,
+    inverse,
+    boardfontsize=10pt,
+    smallboard
+]
+\\
+\textbf{Problema \#4} & \textbf{Problema \#5} & \textbf{Problema \#6} 
+\end{tabular}
+\end{center}
+
+\begin{center}
+\begin{tabular}{ccc}
+% 7
+\chessboard[
+    setfen=7k/2p1r1p1/pb5p/4B2q/5P2/6P1/P1Q4P/R3K3 b Q - 0 0,
+    inverse,
+    boardfontsize=10pt,
+    smallboard
+]
+&
+% 8
+\chessboard[
+    setfen=r1bqkb1r/ppppnpp1/5n1p/1B2N3/4P3/3P4/PPP2PPP/RNBQK2R b KQkq - 0 0,
+    inverse,
+    boardfontsize=10pt,
+    smallboard
+]
+&
+% 9
+\chessboard[
+    setfen=3r2k1/pp4p1/7p/2b2p1P/8/P1Nr1Q2/1Pq1RPP1/1R4K1 b - - 0 0,
+    inverse,
+    boardfontsize=10pt,
+    smallboard
+]
+\\
+\textbf{Problema \#7} & \textbf{Problema \#8} & \textbf{Problema \#9} 
+\end{tabular}
+\end{center}
+
+\begin{center}
+\begin{tabular}{ccc}
+% 10
+\chessboard[
+    setfen=2r1r1k1/1p1qbp1p/3p1p2/p2P4/3Q4/5N1P/PP2RPP1/4R1K1 w - - 0 1,
+    boardfontsize=10pt,
+    smallboard
+]
+&
+% 11
+\chessboard[
+    setfen=r3k3/1p1b1p2/8/p1b1P1N1/5p2/7r/PPP2P2/1RBR2K1 b q - 0 0,
+    inverse,
+    boardfontsize=10pt,
+    smallboard
+]
+&
+% 12
+\chessboard[
+   setfen=4qrk1/p4pb1/B4npp/2p1p3/2Pp4/PP1P2Pb/1N1BPP1P/R1Q1K2R b KQ - 0 0,
+    inverse,
+    boardfontsize=10pt,
+    smallboard
+]
+\\
+\textbf{Problema \#10} & \textbf{Problema \#11} & \textbf{Problema \#12} 
+
+\end{tabular}
+\end{center}
+
+
+\begin{center}
+\begin{tabular}{ccc}
+% 13
+\chessboard[
+    setfen=r2q1rk1/pb1nbn1p/1pp1p1p1/3p1p2/2PP1B2/2N2NPB/PPQ1PP1P/2RR2K1 b - - 0 0,
+    inverse,
+    boardfontsize=10pt,
+    smallboard
+]
+&
+% 14
+\chessboard[
+    setfen=r4b1k/ppp3pp/2n1b2r/2P2p2/3PpP1q/2Q3NP/PP2N1P1/R1B2R1K w - - 0 0,
+    boardfontsize=10pt,
+    smallboard
+]
+&
+% 15
+\chessboard[
+    setfen= r6r/pN1bkppp/n3p3/4n3/8/P5P1/1P1BPP1P/1R2KB1R b K - 0 0,
+    inverse,
+    boardfontsize=10pt,
+    smallboard
+]
+\\
+\textbf{Problema \#13} & \textbf{Problema \#14} & \textbf{Problema \#15} 
+
+\end{tabular}
+\end{center}
+
+
+\begin{center}
+\begin{tabular}{ccc}
+% 16
+\chessboard[
+    setfen=r3r1k1/1q1b1ppp/pnn1p3/1p6/1b1NP3/1P1QBN2/P3BPPP/2R2RK1 w - - 0 0,
+    boardfontsize=10pt,
+    smallboard
+]
+&
+% 17
+\chessboard[
+    setfen=r1bq1rk1/1pp2ppp/p3p3/8/3b4/3B1N2/PPP1QPPP/R3K2R w KQ - 0 0,
+    boardfontsize=10pt,
+    smallboard
+]
+&
+% 18
+\chessboard[
+    setfen= 2b4R/4rkp1/1p1Q3p/p1p2q2/2P1p1p1/1P2P1P1/PB3P1P/6K1 w - - 0 0,
+    boardfontsize=10pt,
+    smallboard
+]
+\\
+\textbf{Problema \#16} & \textbf{Problema \#17} & \textbf{Problema \#18} 
+
+
+
+\end{tabular}
+\end{center}
+
+} %fine del gruppo
+
+
+\ifdefined\mainIncluded\else
+\end{document} 
+\fi

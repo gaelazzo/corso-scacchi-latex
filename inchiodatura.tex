@@ -1,0 +1,184 @@
+
+\ifdefined\mytemplateincluded\else
+\documentclass{mytemplate} % Se compilato autonomamente
+\fi
+
+\ifdefined\mainIncluded\else
+\begin{document} 
+
+
+\fi
+
+
+
+% Inizio del gruppo
+{
+
+
+\mysection{L'inchiodatura e lo spiedo}
+
+
+L'inchiodatura è uno dei motivi tattici che ricorre più frequentemente.
+L'inchiodatura consiste nell'attacco di un pezzo nemico che è situato in una linea (traversa, colonna o diagonale) di fronte ad un pezzo di maggiore importanza. Poiché il pezzo attaccato vale meno, non si può muovere per non lasciare il pezzo alle sue spalle in presa. Quindi il pezzo primo pezzo sulla linea è 'inchiodato', e facile oggetto di cattura.
+Ci sono sue tipi di inchiodatura, quella assoluta e quella relativa.
+L'inchiodatura assoluta la si ha quando alle spalle del pezzo inchiodato c'è il Re dello stesso colore. In tal caso il pezzo inchiodato non si può muovere legalmente per difendersi, poiché lascerebbe il Re sotto scacco.
+Per questo motivo l'inchiodatura assoluta è molto efficace. L'inchiodatura è relativa se non coinvolge il Re. In alcuni di questi casi il pezzo inchiodato può risultare capace di muoversi se a sua volta può produrre una minaccia maggiore della presa del pezzo alle proprie spalle.
+Per questo motivo le inchiodature relative devono essere esaminate con una certa cautela.
+Lo spiedo è lo sfruttamento dell'inchiodatura, che avviene con un pezzo di minor valore rispetto a quello del pezzo inchiodato, idealmente con un pedone, e che porta alla cattura del pezzo inchiodato.
+
+
+\subsection*{Esercizi}
+
+% Tre scacchiere affiancate
+\begin{center}
+\begin{tabular}{ccc}
+% 1
+\chessboard[
+    setfen=1rr3k1/p4p1p/1q4p1/2R2P2/4P3/2Q5/PP4PP/2R3K1 b - - 0 1,
+    inverse,
+    boardfontsize=10pt,
+    smallboard
+]
+&
+% 2
+\chessboard[
+    setfen=rn6/kp3p1p/pq6/N1Q5/P7/7P/5PP1/3R2K1 w - - 0 1,
+    boardfontsize=10pt,
+    smallboard
+]
+&
+% 3
+\chessboard[
+    setfen=1r4k1/p3bppp/1qp1b3/8/4P3/P1NP4/1P1Q1PPP/2KR3R b - - 0 1,
+    inverse,
+    boardfontsize=10pt,
+    smallboard
+]
+\\
+\textbf{Problema \#1} & \textbf{Problema \#2} & \textbf{Problema \#3} 
+\end{tabular}
+\end{center}
+
+
+\begin{center}
+\begin{tabular}{ccc}
+% 4
+\chessboard[
+    setfen=3r3k/1p3rp1/pbp4p/4Q3/4PqP1/2PP1N2/P4PP1/R3R1K1 b - - 0 1,
+    inverse,
+    boardfontsize=10pt,
+    smallboard
+]
+&
+% 5
+\chessboard[
+    setfen=4r3/6pk/1pb2pqp/8/8/P6P/3BRQP1/6K1 b - - 0 1,
+    inverse,
+    boardfontsize=10pt,
+    smallboard
+]
+&
+% 6
+\chessboard[
+    setfen=2q3k1/pbR1bppp/4r3/1Q2p3/8/4P1P1/P4PPK/1BBR4 b - - 0 1,
+    inverse,
+    boardfontsize=10pt,
+    smallboard
+]
+\\
+\textbf{Problema \#4} & \textbf{Problema \#5} & \textbf{Problema \#6} 
+\end{tabular}
+\end{center}
+
+\begin{center}
+\begin{tabular}{ccc}
+% 7
+\chessboard[
+    setfen=4rrk1/1pp2qpp/p2b4/3p4/6b1/2P1B3/PP1Q1PPP/R3KN1R b - - 0 1,
+    inverse,
+    boardfontsize=10pt,
+    smallboard
+]
+&
+% 8
+\chessboard[
+    setfen=1r2bqk1/2p1rpbn/3p3p/1p4n1/3PP2N/1BP1B2P/1P1N1R1K/3Q1R2 w - - 0 1,
+    boardfontsize=10pt,
+    smallboard
+]
+&
+% 9
+\chessboard[
+    setfen=3rq3/ppRr2kp/3Rp1p1/4Pp2/2Q2P2/8/PP4PP/6K1 w - - 0 1,
+    boardfontsize=10pt,
+    smallboard
+]
+\\
+\textbf{Problema \#7} & \textbf{Problema \#8} & \textbf{Problema \#9} 
+\end{tabular}
+\end{center}
+
+\begin{center}
+\begin{tabular}{ccc}
+% 10
+\chessboard[
+    setfen=6r1/R2b2qk/2p1p2p/1pPpPrp1/1P1Qp3/4P3/4N1PP/5RK1 w - - 0 1,
+    boardfontsize=10pt,
+    smallboard
+]
+&
+% 11
+\chessboard[
+    setfen=6k1/1p4b1/3r3p/3q2pP/4Q3/8/4BPP1/1R4K1 w - - 0 1,
+    boardfontsize=10pt,
+    smallboard
+]
+&
+% 12
+\chessboard[
+    setfen=2q2b2/5k2/4bP1r/2pB1Q1p/pp6/8/PPP3PP/2K2R2 w - - 0 1,
+    boardfontsize=10pt,
+    smallboard
+]
+\\
+\textbf{Problema \#10} & \textbf{Problema \#11} & \textbf{Problema \#12} 
+
+\end{tabular}
+\end{center}
+
+
+\begin{center}
+\begin{tabular}{ccc}
+% 13
+\chessboard[
+    setfen=3r2rk/p4p1p/3p1Pp1/3R4/2p1B2Q/8/1q4PP/4R1K1 w - - 0 1,
+    boardfontsize=10pt,
+    smallboard
+]
+&
+% 14
+\chessboard[
+    setfen=4rkr1/1p1Rn1pp/p3p2B/4Qp2/8/8/PPq2PPP/3R2K1 w - - 0 1,
+    boardfontsize=10pt,
+    smallboard
+]
+&
+% 15
+\chessboard[
+    setfen=r2qkbnr/pp2pppp/3p4/3Pn3/4P1b1/5N2/PP3PPP/RNBQKB1R w - - 0 1,
+    boardfontsize=10pt,
+    smallboard
+]
+\\
+\textbf{Problema \#13} & \textbf{Problema \#14} & \textbf{Problema \#15} 
+
+\end{tabular}
+\end{center}
+
+
+} %fine del gruppo
+
+
+\ifdefined\mainIncluded\else
+\end{document} 
+\fi

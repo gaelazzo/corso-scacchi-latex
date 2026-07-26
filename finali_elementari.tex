@@ -1,0 +1,255 @@
+
+\ifdefined\mytemplateincluded\else
+\documentclass{mytemplate} % Se compilato autonomamente
+\fi
+
+\ifdefined\mainIncluded\else
+\begin{document} 
+
+
+\fi
+
+
+% Inizio del gruppo
+{
+\mychapter{Finali elementari}
+\begin{multicols}{3}
+
+\mysection{\texorpdfstring{\hfill\break
+Il finale : consigli generali, alcuni finali
+elementari}{ Il finale : consigli generali, alcuni finali elementari}}\label{il-finale-consigli-generali-alcuni-finali-elementari}
+
+Il finale è la fase della partita in cui entrambi i giocatori rimangono
+con poco materiale. Si parla di `semi-finale' nei casi in cui entrambi i
+giocatori rimangono senza donna. Nel finale il Re assume un'importanza
+primaria, e diviene il protagonista attivo della lotta. Infatti, non
+essendovi più molto rischio di prendere mato, egli può finalmente
+scendere in campo.
+
+Nel finale è necessario fare valere ogni più piccolo vantaggio che si è
+aquisito nel mediogioco. Spesso, comunque, nel finale si svolge
+un'accesa lotta per promuovere un pedone in modo da creare sulla
+scacchiera uno scompenso di materiale tale da facilitare al massimo la
+vittoria di uno dei due partiti.
+
+A tal fine è possibile indicare dei punti fermi della tecnica del finale
+:
+
+\begin{itemize}
+\item
+  evitare impedonature
+\item
+  portare il Re al centro
+\item
+  costringere il Re avversario ai bordi della scacchiera
+\item
+  crearsi una maggioranza di pedoni (es. 3 contro 2) sul lato della
+  scacchiera opposto a quallo in cui si trova il Re avversario
+\end{itemize}
+
+Inoltre, in generale, quando si ha la scelta di catturare un pezzo
+avversario con due pedoni, si cerca di farlo con il pedone che
+catturando si sposta verso il centro.
+
+\mysubsection{Studio Richard Réti}
+Ecco uno studio molto famoso, fatto da Richard Réti, che illustra come
+la centralizzazione del Re salvi un finale apparentemente perso :
+
+\newchessgame[setfen=7K/8/k1P5/7p/8/8/8/8 w - - 0 0]
+
+
+\chessboard[
+    boardfontsize=10pt,
+    tinyboard,
+    addpgf={\LastMove[green]{h8}{f6}},
+    addpgf={\LastMove[green]{f6}{e6}},
+    addpgf={\LastMove[green]{e6}{e5}},
+]
+
+
+\mainline{1. Kg7 h4}
+\mainline{2. Kf6}
+
+
+\chessboard[
+    boardfontsize=10pt,
+    tinyboard    
+]
+
+\storegame{after2Kf6}
+
+Ora, se :
+
+\mainline {2...h3 3. Ke6 Kb6  4. Kd6 h2}
+
+\chessboard[
+    boardfontsize=10pt,
+    tinyboard
+]
+
+\mainline{5. c7  h1Q 6. c8Q}
+ e patta
+
+\restoregame{after2Kf6}
+
+Oppure
+\mainline{2...Kb6 3. Ke5!}
+
+\chessboard[
+    boardfontsize=10pt,
+    tinyboard
+]
+
+.. e adesso :
+
+\begin{itemize}
+\item \variation{3...h3 4. Kd6}
+\item  \variation{3...Kxc6 4. Kf4}
+
+e patta
+
+\end{itemize}
+
+
+\mysubsection{Re e donna contro Re}
+Questo finale è facilmente vinto, bisogna solo stare attenti a non dare stallo. Ad esempio:
+\newchessgame[setfen=K7/8/8/8/4k3/8/8/Q7 w - - 0 0]
+
+\chessboardTiny
+
+
+\mainline{1. Qc3 Kf4 2. Kb7 Ke4 3. Kc6 Kf4 4. Kd5 Kf5 5. Qf3+}
+
+\chessboardTiny
+
+\mainline{5... Kg5 6. Ke6 Kg6 7. Qg4+ Kh6 8. Kf7 Kh7 9. Qh5#}
+\chessboardTiny
+
+\mysubsection{Re e torre contro Re}
+
+\newchessgame[setfen=K7/8/8/8/4k3/8/8/R7 w - - 0 1]
+
+\mainline{1. Kb7 Kd4 2. Kc6}
+abbiamo centralizzato il Re
+\chessboardTiny
+
+\mainline{2... Ke4 3. Kc5 Ke3 4. Ra4 Kd3 5. Kd5 Ke3 6. Rb4}
+\chessboardTiny
+
+ora guadagnamo l'opposizione
+
+\mainline{6... Kf3 7. Ke5 Ke3 8. Rb3}
+\chessboardTiny
+
+
+Con questa manovra costringiamo il Re avversario a retrocedere di una traversa
+
+\mainline{8... Kd2 9. Ke4 Kc2 10. Re3 Kd2 11. Rh3 Kc2}
+\chessboardTiny
+ora guadagnamo di nuovo l'opposizione aiutandoci con delle mosse di torre apparentemente inutili
+
+\mainline{12. Kd4 Kb2 13. Kc4 Kc2 14. Rh2+}
+\chessboardTiny
+
+di nuovo costringiamo il Re avversario a retrocedere. Poi ripetiamo la manovra e diamo matto.
+
+\mainline{14... Kd1 15. Kc3 Ke1 16. Kd3 Kf1 17. Ke3 Kg1 18. Re2 Kf1 19. Rc2 Kg1 20. Kf3 Kh1 21. Kg3 Kg1 22. Rc1#}
+
+
+\mysubsection{Re e due alfieri contro Re}
+\newchessgame[setfen=8/8/8/3k4/8/8/8/K2BB3 w - - 0 0]
+\chessboardTiny
+centralizziamo il Re
+
+\mainline{ 1. Kb2 Ke4 2. Kc3 Kd5}
+\chessboardTiny
+
+Ora con gli alfieri man mano costringiamo il Re avversario sull'ultima traversa
+
+\mainline{ 3. Bf3+ Ke5 4. Bg3+}
+\chessboardTiny
+
+\mainline{ 4... Ke6 5. Kd4 Kf5 6. Kd5 Kf6 7. Bg4 Kg5}
+\chessboardTiny
+Qui dobbiamo fare attenzione:
+\newline
+
+\mainline{ 8. Bh3 Kf6 9. Bh4+ Kf7 10. Bf5 Ke8 11. Ke6}
+\chessboardTiny
+\newline
+
+\mainline{11... Kf8 12. Kf6 Ke8 13. Kg6}
+\chessboardTiny
+come si può vedere, il Re nero è intrappolato, ora lo dobbiamo portare in un angolo
+\newline
+
+\mainline{13... Kf8 14. Bd7 Kg8 15. Be7 Kh8 16. Bc6 Kg8 17. Bd5+ Kh8 18. Bf6#}
+\chessboardTiny
+\newline
+
+In generale, bisogna cercare di portarsi in una posizione simile a questa:
+
+\newchessgame[setfen=6k1/8/2BB2K1/8/8/8/8/8 w - - 0 1]
+\chessboardTiny
+In questo caso, col tratto, il bianco vince con 
+\mainline{1. Bd5+ Kh8 2.Be5#}
+
+Mentre col tratto al nero, il bianco vince con 
+
+\newchessgame[setfen=6k1/8/3B2K1/1B6/8/8/8/8 w - - 0 1]
+\hidemoves{1.Bc6}
+\chessboardTiny
+\mainline{1...Kh8 2. Bb5! Kg8 3. Bd5+ Kh8 4. Be5#}
+
+
+\mysubsection{Re cavallo e alfiere contro Re}
+
+
+
+
+Il Re avversario deve essere spinto prima verso il bordo, poi verso l'angolo controllato dal proprio alfiere. I due pezzi leggeri richiedono costantemente l'aiuto del proprio Re. Vediamo alcune manovre tipiche.
+Supponiamo di aver portato il nero nella seguente posizione:
+\newchessgame[setfen=8/8/8/8/1B6/3N4/2K5/k7 w - - 0 1]
+\chessboardTiny
+Allora vinceremo con 
+
+\mainline{1. Bc5 Ka2 2. Nc1+ Ka1 3. Bd4# }
+\chessboardTiny
+
+Vediamo un esempio di come sia possibile condurre il Re nell'angolo voluto.
+
+\newchessgame[setfen=8/8/kNKB4/8/8/8/8/8 w - - 0 0]
+\chessboardTiny
+\mainline{1. Bb8 Ka5 2.Nd5! Ka4}
+
+Se \variation{2... Ka6 3.Nc7+ Ka5 4. Kc5 Ka4 5. Kc4 Ka5 6. Ba7 Ka4 7.Bb6 Ka3 8.Ba5}
+
+\chessboardTiny
+\mainline{3. Kc5 Kb3}
+\chessboardTiny
+sembra che il Re nero riesca a scappare ma...
+\mainline{4. Nb4! Kc3 5. Bf4}
+\chessboardTiny
+ricordarsi di questa manovra alfiere+cavallo!
+
+\mainline{5...Kb3 6. Be5 Ka4}
+\chessboardTiny
+attenzione adesso:
+\mainline{7. Kc4 Ka5 8.Bc7+ Ka4 9. Nd3 Ka3}
+\chessboardTiny
+\mainline{10. Bb6! Ka4 11.Nb2+ Ka3 12. Kc3 Ka2 13. Kc2 Ka3 14. Bc5+ Ka2 15.Nd3 Ka1}
+\chessboardTiny
+che è la posizione che volevamo raggiungere.
+A questo punto si può dare matto con 
+\mainline{16. Bb4 Ka2 17. Nc1+ Ka1 18. Bc3#}
+\chessboardTiny
+
+
+\end{multicols}
+
+} %fine del gruppo
+
+
+\ifdefined\mainIncluded\else
+\end{document} 
+\fi
