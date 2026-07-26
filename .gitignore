@@ -23,8 +23,9 @@
 *.dvi
 *.ps
 
-# PDF generati
+# PDF generati (tranne il libro completo, che viene pubblicato)
 *.pdf
+!_main.pdf
 
 # Sistema
 Thumbs.db

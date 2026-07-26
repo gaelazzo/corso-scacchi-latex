@@ -5,6 +5,8 @@ Un corso di scacchi in italiano scritto in LaTeX, con diagrammi generati tramite
 
 Autore: Gaetano Lazzo
 
+📕 **[Scarica il libro completo in PDF](_main.pdf)**
+
 ## Contenuto
 
 Il libro è organizzato in capitoli; ogni capitolo è un file `.tex` indipendente,
@@ -118,7 +120,12 @@ La classe estende `book` (A4, fronte-retro) e definisce fra l'altro:
 - `\boardconumeri{opzioni}{annotazioni}` e `\segnacasa{col}{riga}{testo}` —
   scacchiere con annotazioni sovrapposte
 
+## PDF
+
+Il libro completo già compilato è disponibile qui: [**_main.pdf**](_main.pdf).
+
 ## Note
 
 I file generati dalla compilazione (`.aux`, `.log`, `.out`, `.toc`,
-`.synctex.gz`) e i PDF non sono versionati: vedi [.gitignore](.gitignore).
+`.synctex.gz`) non sono versionati, così come i PDF dei singoli capitoli:
+l'unico PDF nel repository è `_main.pdf`. Vedi [.gitignore](.gitignore).
